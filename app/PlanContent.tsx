@@ -182,6 +182,8 @@ export default function PlanContent() {
           <Flag t="5 · Alex's capacity">At roughly half his time, there&rsquo;s a limit to how many Top talent Alex can post for. I&rsquo;ll propose a cap after the first two weeks.</Flag>
           <Flag t="6 · Putting more talent on iCheck">Placing more of our talent on iCheck gives them exposure and brings more users to iCheck. If we aren&rsquo;t doing it for every suitable talent, we should be.</Flag>
           <Flag t="7 · Ad platform rules for recruiting">Ad platforms are strict about anything tied to adult content. I&rsquo;ll confirm which allow agency recruiting ads before we design any.</Flag>
+          <Flag t="8 · Alex as &ldquo;funnels and tech&rdquo;">On Discord and elsewhere, Alex is known as the &ldquo;funnels and tech&rdquo; person: funnels, links, and support across social platforms. I think that fits the Operations lane in this plan, since whoever runs an account owns its links and its place in the funnel, and platform support is part of setup. I want to make sure we all mean the same thing by his role. If &ldquo;funnels and tech&rdquo; covers more than this plan assumes, tell me and I&rsquo;ll build it in.</Flag>
+          <Flag t="9 · The promo group">I noticed a promo group on Discord with other people working in it, and I&rsquo;d like to understand how it fits. Is it another team promoting our talent, or something different that goes by the same name? If it overlaps with marketing, I&rsquo;d like to know why it&rsquo;s set up separately, whether it will use the same content, accounts and links we do, and whether it should come into this structure. The aim is one clear picture of who promotes our talent, so no one doubles up or gets in each other&rsquo;s way.</Flag>
         </div>
       </Sec>
 
@@ -192,7 +194,8 @@ export default function PlanContent() {
           {[
             ['The active talent list', 'Nothing loads without it'],
             ['Who sits at each service level', 'Decides who gets Alex’s operations work'],
-            ['Confirm Alex’s 50/50 split with iCheck', 'Sets how much operations work we can take on'],
+            ['Confirm Alex’s 50/50 split with iCheck and his “funnels and tech” scope', 'Sets how much operations work we can take on'],
+            ['What the promo group does and how it fits', 'Keeps two teams from promoting the same talent'],
             ['Password manager, company emails and numbers', 'Needed before Alex runs accounts at scale'],
             ['Account ownership and talent permission to post', 'Protects LUXE if a talent leaves'],
             ['Tracking links on accounts we run only, or wider', 'Decides what we can attribute'],
