@@ -105,7 +105,7 @@ export default function PlanContent() {
           <div className="pl-tr pl-th"><span>When</span><span>What leadership gets from me</span></div>
           {[
             ['Every weekday', 'I review every report and send a short update by 6 PM PT: what moved, what’s blocked, what needs a decision.'],
-            ['Every Friday', 'The scoreboard: five numbers, what changed, and next week’s priorities.'],
+            ['Every Friday', 'The scoreboard: five numbers, growth against starting numbers, what changed, and next week’s priorities.'],
             ['Every week', 'A check-in with each arm to review their work and fix what isn’t working.'],
             ['Every new plan', 'A review of each talent plan before it goes out, within one business day.'],
             ['Every 30 days', 'A review of each talent against their starting numbers, with a service-level recommendation.'],
@@ -150,7 +150,7 @@ export default function PlanContent() {
         </div>
       </Sec>
 
-      <Sec id="measure" n="04" kicker="Results, not activity" title="How we measure it" lead="Leadership sees five numbers every Friday. Behind them, each arm tracks its own in the dashboard.">
+      <Sec id="measure" n="04" kicker="Results, not activity" title="How we measure it" lead="Leadership sees five numbers every Friday, plus growth against starting numbers for the talent we work with, so work a tracking link can’t capture still counts. Behind them, each arm tracks its own in the dashboard.">
         <div className="pl-kpis">
           {[['Talent with a current plan', 'Updated in the last 14 days'], ['Hours to first contact', 'Signing to first message'], ['Talent lost', 'This week, with the reason'], ['New attributed subs', 'Through our tracking links'], ['Attributed revenue', 'Confirmed with Sales']].map(([a, b]) => <div key={a}><b>{a}</b><span>{b}</span></div>)}
         </div>
@@ -186,7 +186,7 @@ export default function PlanContent() {
 
       <Sec id="launch" n="06" kicker="No long roadmap" title="Launch sequence" lead="Once we have the green light, we work through these steps in order, and each one sets up the next.">
         <ol className="pl-launch">
-          {['Leadership confirms the active talent list.', 'Every talent goes into the dashboard, with a service level once approved.', 'The team gets the walkthrough video and the written guides.', 'Kayleigh updates every talent: last check-in, content sheet, niche, next check-in.', 'Jaelyn’s questionnaire and onboarding steps are finalized and tied to the dashboard.', 'Alex sets up approved accounts, with tracking links on every account we run.', 'The password manager, company emails and numbers, and the access register.', 'Daily reports start; the first Friday scoreboard follows that week.', 'The recruiting site and ad mockups come to you for review.'].map((s) => <li key={s}>{s}</li>)}
+          {['Leadership confirms the active talent list.', 'Every talent goes into the dashboard, with a service level once approved.', 'The team gets the walkthrough video and the written guides.', 'Kayleigh updates every talent: last check-in, content sheet, niche, starting numbers, next check-in.', 'Jaelyn’s questionnaire and onboarding steps are finalized and tied to the dashboard.', 'Alex sets up approved accounts, with tracking links on every account we run.', 'The password manager, company emails and numbers, and the access register.', 'Daily reports start; the first Friday scoreboard follows that week.', 'The recruiting site and ad mockups come to you for review.'].map((s) => <li key={s}>{s}</li>)}
         </ol>
         <h3>What success looks like after 30 days</h3>
         <ul className="pl-checks">
