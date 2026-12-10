@@ -151,3 +151,10 @@
 .pl-gatechip b{white-space:nowrap}
 .pl button,.pl input,.pl textarea{font-family:inherit}
 .pl-grid2+p,.pl-grid3+p{margin-top:20px}
+.pl-flow{list-style:none;counter-reset:f;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:0;margin:20px 0 4px}
+.pl-flow li{counter-increment:f;position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px}
+.pl-flow li::before{content:counter(f);display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--rose);color:#16070d;font-weight:800;font-size:14px;margin-bottom:10px}
+.pl-flow li b{display:block;font-size:16px;margin-bottom:4px}
+.pl-flow li .pl-tag{margin-bottom:6px}
+.pl-flow li p{margin:0;font-size:14px;line-height:1.5;color:var(--mut)}
+@media (max-width:860px){.pl-flow{grid-template-columns:1fr}}

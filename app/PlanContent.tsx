@@ -13,16 +13,29 @@ const Sec = ({ id, n, kicker, title, lead, children }: { id: string; n: string; 
   </section>
 )
 
+const FLOW: [string, string, string][] = [
+  ['Proposed', 'Anyone', 'A task is proposed with an owner, a due date and “Done when”: what counts as finished.'],
+  ['Approved', 'An admin', 'Approve it, or send it back with a note.'],
+  ['In progress', 'The owner', 'Doing, or Blocked with a reason. Blocked work shows on the Overview.'],
+  ['Ready for review', 'The owner', 'Finished work comes back with notes for the admin.'],
+  ['Done', 'An admin', 'Checked against “Done when” and signed off, with who and when on record.'],
+]
+const FLOW_SHOTS: [string, string, string][] = [
+  ['approvals', 'Approvals', 'Proposed work waits for an admin. Approve or send back in one tap.'],
+  ['taskform', 'The task', 'Each task says who owns it, when it’s due and what “done” means.'],
+  ['review', 'Ready for review', 'Finished work is checked before it’s marked done. Only admins can close a task.'],
+]
+
 const SHOTS: [string, string, string][] = [
   ['overview', 'Overview', 'The Friday numbers, what’s overdue or blocked, talent at risk and today’s reports, at a glance.'],
-  ['approvals', 'Approvals', 'Proposed work waits for leadership. Approve or send back in one tap.'],
   ['talent', 'Talent', 'Service level, stage, last contact and next check-in for every talent. Overdue check-ins turn red.'],
   ['record', 'Talent records', 'Starting numbers, latest numbers and notes to Sales live on each talent.'],
   ['onboarding', 'Onboarding', 'Every signing against the 24-hour and 72-hour checkpoints.'],
   ['brands', 'Brand deals', 'Each pitch from research to signed, with leadership review built in.'],
   ['content', 'Content', 'Requested, received, ready, posted: the handoff from Kayleigh to Alex.'],
   ['reports', 'Daily reports', 'Five lines from everyone by 5 PM PT.'],
-  ['playbooks', 'Playbooks', 'Every guide, step by step, where the team works.'],
+  ['playbooks', 'Playbooks', 'Every guide, step by step, where the team works, including how tasks move and tips for using the dashboard.'],
+  ['settings', 'Settings', 'Admins change dropdowns, rules and menu names themselves, no developer needed.'],
 ]
 
 export default function PlanContent() {
@@ -152,6 +165,17 @@ export default function PlanContent() {
 
       <Sec id="demo" n="05" kicker="Where the department runs" title="The dashboard" lead="One place for every talent, task, approval and report. Here's a quick tour.">
         <video className="pl-video" controls preload="metadata" poster="/media/poster.jpg" playsInline><source src="/media/walkthrough.mp4" type="video/mp4" /></video>
+        <h3>How a task moves</h3>
+        <p>Leadership approves what gets done, and signs off that it got done. Every task follows the same five steps.</p>
+        <ol className="pl-flow">
+          {FLOW.map(([t, who, c]) => <li key={t}><b>{t}</b><span className="pl-tag">{who}</span><p>{c}</p></li>)}
+        </ol>
+        <div className="pl-shots">
+          {FLOW_SHOTS.map(([f, t, c]) => (
+            <figure key={f} className="pl-shot"><img src={`/media/${f}.jpg`} alt={`${t} screen`} loading="lazy" /><figcaption><b>{t}</b><span>{c}</span></figcaption></figure>
+          ))}
+        </div>
+        <h3>Everything else, in one place</h3>
         <div className="pl-shots">
           {SHOTS.map(([f, t, c]) => (
             <figure key={f} className="pl-shot"><img src={`/media/${f}.jpg`} alt={`${t} screen`} loading="lazy" /><figcaption><b>{t}</b><span>{c}</span></figcaption></figure>
