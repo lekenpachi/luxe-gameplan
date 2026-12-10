@@ -148,3 +148,5 @@
   .pl-tr{grid-template-columns:1fr;gap:4px}
   .pl-nav div a:not(.pl-nav-cta){display:none}
 }
+.pl-gatechip b{white-space:nowrap}
+.pl button,.pl input,.pl textarea{font-family:inherit}
