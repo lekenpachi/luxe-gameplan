@@ -1,0 +1,212 @@
+import SignOff from './SignOff'
+
+const Flag = ({ t, children }: { t: string; children: React.ReactNode }) => (
+  <div className="pl-flag"><p className="pl-flag-t"><span aria-hidden>⚠️</span>{t}</p><div>{children}</div></div>
+)
+const Gate = ({ n, q }: { n: string; q: string }) => (
+  <a href="#signoff" className="pl-gatechip"><span aria-hidden>✅</span><b>Sign-off {n}:</b> {q}</a>
+)
+const Sec = ({ id, n, kicker, title, lead, children }: { id: string; n: string; kicker: string; title: string; lead?: string; children: React.ReactNode }) => (
+  <section id={id} className="pl-sec">
+    <div className="pl-sec-head"><p className="pl-eyebrow"><span className="pl-num">{n}</span>{kicker}</p><h2>{title}</h2>{lead && <p className="pl-lead">{lead}</p>}</div>
+    {children}
+  </section>
+)
+
+const SHOTS: [string, string, string][] = [
+  ['overview', 'Overview', 'The Friday numbers, what’s overdue or blocked, talent at risk and today’s reports, at a glance.'],
+  ['approvals', 'Approvals', 'Proposed work waits for leadership. Approve or send back in one tap.'],
+  ['talent', 'Talent', 'Service level, stage, last contact and next check-in for every talent. Overdue check-ins turn red.'],
+  ['record', 'Talent records', 'Starting numbers, latest numbers and notes to Sales live on each talent.'],
+  ['onboarding', 'Onboarding', 'Every signing against the 24-hour and 72-hour checkpoints.'],
+  ['brands', 'Brand deals', 'Each pitch from research to signed, with leadership review built in.'],
+  ['content', 'Content', 'Requested, received, ready, posted: the handoff from Kayleigh to Alex.'],
+  ['reports', 'Daily reports', 'Five lines from everyone by 5 PM PT.'],
+  ['playbooks', 'Playbooks', 'Every guide, step by step, where the team works.'],
+]
+
+export default function PlanContent() {
+  return (
+    <main className="pl">
+      <nav className="pl-nav" aria-label="Sections">
+        <span className="pl-brand">LUXE <i>Marketing</i></span>
+        <div>
+          <a href="#read">Read</a><a href="#structure">Structure</a><a href="#runs">How it runs</a><a href="#demo">Dashboard</a><a href="#launch">Launch</a><a href="#flags">Flags</a><a href="#signoff" className="pl-nav-cta">Sign off</a>
+        </div>
+      </nav>
+
+      <header className="pl-hero">
+        <p className="pl-eyebrow">LUXE Marketing · Confidential</p>
+        <h1>The Marketing Department<br /><em>Game Plan</em></h1>
+        <p className="pl-lead">LUXE has the people to run a real marketing department. This plan gives it the structure, one shared process, and one place to run it all.</p>
+        <p className="pl-mut">Prepared by Danny, Interim CMO · December 2026</p>
+        <div className="pl-hero-cta"><a className="pl-btn" href="#read">Read the plan</a><a className="pl-btn ghost" href="#demo">Watch the demo</a></div>
+        <div className="pl-three">
+          <div><span className="pl-num">01</span><b>My read</b><p>Is my read of where we stand correct?</p></div>
+          <div><span className="pl-num">02</span><b>The structure</b><p>Can I organize the department this way?</p></div>
+          <div><span className="pl-num">03</span><b>The green light</b><p>Can we start executing?</p></div>
+        </div>
+        <p className="pl-mut pl-small">Three decisions, made at the bottom of this page. Once they&rsquo;re approved, every task after that is approved inside the dashboard.</p>
+      </header>
+
+      <Sec id="read" n="01" kicker="Where we stand" title="My read" lead="Marketing has capable people and no system. Over the past week I worked alongside Jaelyn, Kayleigh and Alex, learned what each does day to day, and traced how talent move from signing to support.">
+        <div className="pl-grid2">
+          {[
+            ['Onboarding is where we win or lose talent.', 'A new signing recently left within a day because another agency reached them first with a plan.'],
+            ['Strategy isn’t connected to execution.', 'Good recommendations get made, but there’s no set route to someone acting on them, and no check on whether they worked.'],
+            ['We have execution capacity, but no marketing lane for it.', 'Alex’s team can run accounts, but most of its time goes to iCheck.'],
+            ['We don’t measure results.', 'No shared numbers, no central task list, no record of what talent put in place or what changed.'],
+            ['We advise, but we don’t operate.', 'We clean up talent’s main accounts but don’t post on them. The agencies we compete with do both.'],
+            ['Account access is informal.', 'Logins and verification codes move through texts. That’s slow, and it isn’t secure.'],
+            ['Retention gets less attention than it deserves.', 'Keeping talent heard and answered quickly protects revenue as much as new traffic.'],
+          ].map(([h, p]) => <div key={h} className="pl-card"><b>{h}</b><p>{p}</p></div>)}
+          <div className="pl-card pl-accent"><b>The bottom line</b><p>If LUXE wants to compete with the top agencies, a full-service marketing department isn&rsquo;t optional. The rest of this plan is how I&rsquo;ll build it.</p></div>
+        </div>
+        <Gate n="1" q="Is this read correct?" />
+      </Sec>
+
+      <Sec id="structure" n="02" kicker="How the department is organized" title="The structure" lead="I lead the department and set its strategy. Three arms report to me, each with one job.">
+        <div className="pl-org">
+          <div className="pl-org-lead"><b>Danny · Strategy and leadership</b><span>Sets priorities, reviews all work, holds every arm to the standard</span></div>
+          <div className="pl-org-arms">
+            <div><b>Onboarding</b><i>Jaelyn</i><span>Logs every signing and hands talent to Kayleigh within 24 hours</span></div>
+            <div><b>Social media consultant</b><i>Kayleigh</i><span>The talent relationship, cleanup, niches, content direction and brand deals</span></div>
+            <div><b>Operations</b><i>Alex</i><span>Runs the accounts we run: setup, posting, streaming, iCheck placement</span></div>
+          </div>
+          <div className="pl-org-base">Every step is logged in the dashboard</div>
+        </div>
+
+        <h3>What I bring</h3>
+        <p>Most agencies split this work across a strategist, a designer and an operations lead. I cover all three, so strategy, creative and systems come from one place and stay aligned.</p>
+        <div className="pl-grid3">
+          {[
+            ['Marketing strategy and consulting', 'I diagnose what’s working and what isn’t, then build the plan to fix it. This plan is that work.'],
+            ['Social media and content', 'I set the direction for every talent: niche, positioning, content and funnels. Every recommendation runs through me.'],
+            ['Design and web', 'I’ve designed and built websites for dozens of businesses through my own studio. The recruiting site, ads and link pages get built in-house.'],
+            ['Operations and systems', 'I build the processes and guides that make the work repeatable, and I’ve set the department up on Argenté, the operations platform I developed independently through my company, FerroPixel.'],
+            ['Leadership and management', 'I put each person where they’ll succeed, train them, and hold them to the standard.'],
+          ].map(([h, p]) => <div key={h} className="pl-card"><b>{h}</b><p>{p}</p></div>)}
+          <div className="pl-card pl-accent"><b>Already done</b><p>Before asking for approval, I diagnosed the department, designed this structure, set the department up on the dashboard and wrote every guide.</p></div>
+        </div>
+        <div className="pl-table">
+          <div className="pl-tr pl-th"><span>When</span><span>What leadership gets from me</span></div>
+          {[
+            ['Every weekday', 'I review every report and send a short update by 6 PM PT: what moved, what’s blocked, what needs a decision.'],
+            ['Every Friday', 'The scoreboard: five numbers, what changed, and next week’s priorities.'],
+            ['Every week', 'A check-in with each arm to review their work and fix what isn’t working.'],
+            ['Every new plan', 'A review of each talent plan before it goes out, within one business day.'],
+            ['Every 30 days', 'A review of each talent against their starting numbers, with a service-level recommendation.'],
+            ['Ongoing', 'The guides, tracking, and the inbound recruiting site and ads, built and kept current.'],
+          ].map(([a, b]) => <div key={a} className="pl-tr"><span>{a}</span><span>{b}</span></div>)}
+        </div>
+
+        <blockquote className="pl-quote"><b>Kayleigh advises on accounts the talent runs. Alex runs accounts we run.</b><span>The platform doesn&rsquo;t decide who owns a task; who&rsquo;s hands-on does. Whoever runs an account also owns its links and its place in the funnel.</span></blockquote>
+
+        <Flag t="Alex's time (pending confirmation)">My understanding from Chase is that Alex splits his time roughly 50/50, half on iCheck and half on marketing. iCheck work stays as it is; this plan only draws on the marketing half. Please confirm the split.</Flag>
+
+        <h3>Service levels</h3>
+        <p>Every talent gets onboarding and the consultant treatment. Operations work goes to the talent who matter most to revenue, until the department has the capacity to offer it more widely.</p>
+        <div className="pl-grid3 pl-tiers">
+          <div className="pl-card"><span className="pl-tag">Standard</span><b>Every talent</b><p>Onboarding, account cleanup and positioning, niche and content direction, regular check-ins with before-and-after tracking.</p></div>
+          <div className="pl-card"><span className="pl-tag">Priority</span><b>Higher earners and talent we most want to keep</b><p>Standard, plus Alex sets them up on new and underused platforms, which they post on themselves.</p></div>
+          <div className="pl-card pl-accent"><span className="pl-tag">Top</span><b>Our highest earners</b><p>Priority, plus Alex&rsquo;s team posts for them on the platforms we run.</p></div>
+        </div>
+        <div className="pl-decision"><p className="pl-flag-t"><span aria-hidden>🔷</span>Decision for leadership: who sits at each level</p><p>It&rsquo;s a revenue call, so it&rsquo;s yours. I&rsquo;ll bring a recommended list once the active talent list is in.</p></div>
+        <Gate n="2" q="Can I organize the department this way?" />
+      </Sec>
+
+      <Sec id="runs" n="03" kicker="Execution" title="How it runs" lead="Every talent goes through the same steps in the same order, and every step is logged in the dashboard. If it isn't in the dashboard, it isn't in the system.">
+        <ol className="pl-steps">
+          {[
+            ['Signing day', 'Jaelyn', 'Sends the onboarding questionnaire and logs the signing with the time it happened.'],
+            ['Within 24 hours', 'Jaelyn to Kayleigh', 'The answers go to Kayleigh, and Kayleigh makes first contact.'],
+            ['Within 72 hours', 'Kayleigh, reviewed by me', 'A written plan: cleanup, niche, content direction, first priorities. Starting numbers recorded.'],
+            ['Service level set', 'Me, approved by leadership', 'Priority and Top talent go to Alex.'],
+            ['Operations', 'Alex', 'Sets up accounts on new platforms and, for Top talent, posts on the accounts we run.'],
+            ['Ongoing check-ins', 'Kayleigh', 'Each logged with the next date, what the talent put in place, and what changed.'],
+            ['30-day review', 'Me', 'Results against starting numbers, the plan adjusted, the service level reviewed.'],
+          ].map(([h, who, p]) => <li key={h}><b>{h}</b><i>{who}</i><p>{p}</p></li>)}
+        </ol>
+        <div className="pl-grid2">
+          <div className="pl-card"><b>Prioritize, then close the loop</b><p>Each plan leads with the few changes that matter most. At every check-in we log what was adopted, how consistently they&rsquo;re posting, and what moved.</p></div>
+          <div className="pl-card"><b>Content handoff</b><p>Kayleigh gets content from talent and logs it; Alex posts from what&rsquo;s marked ready. Requests run through the dashboard, not group chats.</p></div>
+          <div className="pl-card"><b>Working with Sales</b><p>Marketing brings more fans to each talent&rsquo;s page and keeps talent with LUXE; Sales turns those fans into revenue. Positioning changes go to Sales, Sales confirms our numbers every Friday, and warning signs travel both ways.</p></div>
+          <div className="pl-card"><b>Keeping talent</b><p>Talent messages are answered the same business day. A talent who goes quiet, misses two check-ins or raises a complaint is marked At risk, and I contact them within one business day.</p></div>
+          <div className="pl-card"><b>Escalation</b><p>No action after two check-ins comes to me. Still stuck after I&rsquo;ve spoken with them, it goes to Charity.</p></div>
+          <div className="pl-card"><b>Daily rhythm</b><p>Everyone files a five-line report by 5 PM PT. I review them, send leadership a short update, and send a scoreboard every Friday.</p></div>
+        </div>
+      </Sec>
+
+      <Sec id="measure" n="04" kicker="Results, not activity" title="How we measure it" lead="Leadership sees five numbers every Friday. Behind them, each arm tracks its own in the dashboard.">
+        <div className="pl-kpis">
+          {[['Talent with a current plan', 'Updated in the last 14 days'], ['Hours to first contact', 'Signing to first message'], ['Talent lost', 'This week, with the reason'], ['New attributed subs', 'Through our tracking links'], ['Attributed revenue', 'Confirmed with Sales']].map(([a, b]) => <div key={a}><b>{a}</b><span>{b}</span></div>)}
+        </div>
+        <div className="pl-table">
+          <div className="pl-tr pl-th"><span>Arm</span><span>What it tracks</span></div>
+          <div className="pl-tr"><span>Onboarding</span><span>Hours from signing to handoff; questionnaire completion; signings logged the same day</span></div>
+          <div className="pl-tr"><span>Social media consultant</span><span>Roster with a current plan; check-ins on time; recommendations adopted; 30-day growth against starting numbers; reply time; brand deals pitched and closed</span></div>
+          <div className="pl-tr"><span>Operations</span><span>Accounts set up; posts per week; traffic and subscribers through tracking links; stream hours against plan; iCheck placements; account health</span></div>
+        </div>
+        <Flag t="Work that can't carry a tracking link">Most of Kayleigh&rsquo;s work happens on accounts where we won&rsquo;t ask talent to change their main link, so it can&rsquo;t carry a tracking link. That doesn&rsquo;t mean it isn&rsquo;t bringing in subscribers. We measure it with before-and-after snapshots: starting numbers at onboarding, compared at every check-in and at 30 days.</Flag>
+      </Sec>
+
+      <Sec id="demo" n="05" kicker="Where the department runs" title="The dashboard" lead="One place for every talent, task, approval and report. Here's a quick tour.">
+        <video className="pl-video" controls preload="metadata" poster="/media/poster.jpg" playsInline><source src="/media/walkthrough.mp4" type="video/mp4" /></video>
+        <div className="pl-shots">
+          {SHOTS.map(([f, t, c]) => (
+            <figure key={f} className="pl-shot"><img src={`/media/${f}.jpg`} alt={`${t} screen`} loading="lazy" /><figcaption><b>{t}</b><span>{c}</span></figcaption></figure>
+          ))}
+        </div>
+        <p className="pl-mut pl-small">Shown with sample talent. The real roster loads once the plan is approved.</p>
+      </Sec>
+
+      <Sec id="launch" n="06" kicker="No long roadmap" title="Launch sequence" lead="Once we have the green light, we work through these steps in order, and each one sets up the next.">
+        <ol className="pl-launch">
+          {['Leadership confirms the active talent list.', 'Every talent goes into the dashboard, with a service level once approved.', 'The team gets the walkthrough video and the written guides.', 'Kayleigh updates every talent: last check-in, content sheet, niche, next check-in.', 'Jaelyn’s questionnaire and onboarding steps are finalized and tied to the dashboard.', 'Alex sets up approved accounts, with tracking links on every account we run.', 'The password manager, company emails and numbers, and the access register.', 'Daily reports start; the first Friday scoreboard follows that week.', 'The recruiting site and ad mockups come to you for review.'].map((s) => <li key={s}>{s}</li>)}
+        </ol>
+        <h3>What success looks like after 30 days</h3>
+        <ul className="pl-checks">
+          {['Every talent in the dashboard with a service level and a written plan.', 'Every new signing contacted within 24 hours, with a plan within 72.', 'Starting numbers recorded and at least one check-in logged for every talent.', 'The first Priority and Top talent live on new platforms, with tracking links.', 'A daily report from everyone, every weekday, and four Friday scoreboards.', 'Account access running through the password manager and access register, if approved.'].map((s) => <li key={s}>{s}</li>)}
+        </ul>
+        <h3>Inbound recruiting</h3>
+        <p>We haven&rsquo;t put enough into bringing talent to us. I&rsquo;ll build a talent-facing site with an application form that lands directly in the dashboard&rsquo;s Recruiting page, plus ads that send creators to it once we&rsquo;ve confirmed which platforms allow them. Mockups follow for your review.</p>
+        <Gate n="3" q="Can we start executing?" />
+      </Sec>
+
+      <Sec id="flags" n="07" kicker="Needs leadership's attention" title="Flags for leadership" lead="The first three matter most.">
+        <div className="pl-flags">
+          <Flag t="1 · Operational security">As Alex&rsquo;s team starts running accounts, logins have to stay out of group chats and stay with LUXE when people leave. We need a LUXE-owned password manager, company emails and phone numbers for the accounts we run, the access register, same-day offboarding, and no passwords in Discord or texts. If some of this exists already, I just need to know what&rsquo;s in place.</Flag>
+          <Flag t="2 · Posting on every platform is the next level">Today we advise on talent&rsquo;s Instagram, TikTok and X but don&rsquo;t post on them; Alex&rsquo;s team posts only on platforms like Reddit, Snapchat and Tryst. The agencies we compete with post everywhere. We start with the current setup and grow operations until we can post on Instagram, TikTok and X for Top talent.</Flag>
+          <Flag t="3 · Who owns the accounts we create">If a talent leaves, does LUXE keep the accounts we built and ran, or do they go with her? We also need written permission from each talent before we post on her behalf. This may belong in the talent contract.</Flag>
+          <Flag t="4 · Tracking links and attribution">I recommend tracking links on every account Alex runs, but not asking talent to change their main link right now. Some of our impact will show up as growth rather than attributed revenue. Talent have already asked whether this work is being done for them, so visible results matter.</Flag>
+          <Flag t="5 · Alex's capacity">At roughly half his time, there&rsquo;s a limit to how many Top talent Alex can post for. I&rsquo;ll propose a cap after the first two weeks.</Flag>
+          <Flag t="6 · Putting more talent on iCheck">Placing more of our talent on iCheck gives them exposure and brings more users to iCheck. If we aren&rsquo;t doing it for every suitable talent, we should be.</Flag>
+          <Flag t="7 · Ad platform rules for recruiting">Ad platforms are strict about anything tied to adult content. I&rsquo;ll confirm which allow agency recruiting ads before we design any.</Flag>
+        </div>
+      </Sec>
+
+      <Sec id="needs" n="08" kicker="The ask" title="What it costs, and what I need">
+        <div className="pl-card pl-accent"><b>Nothing new to start.</b><p>The plan runs on the team and the dashboard we already have. Add-ons such as a password manager, phone numbers, the recruiting site and ads are each quoted when we decide to add them, and nothing is bought without your approval.</p></div>
+        <div className="pl-table">
+          <div className="pl-tr pl-th"><span>Decision</span><span>Why it matters</span></div>
+          {[
+            ['The active talent list', 'Nothing loads without it'],
+            ['Who sits at each service level', 'Decides who gets Alex’s operations work'],
+            ['Confirm Alex’s 50/50 split with iCheck', 'Sets how much operations work we can take on'],
+            ['Password manager, company emails and numbers', 'Needed before Alex runs accounts at scale'],
+            ['Account ownership and talent permission to post', 'Protects LUXE if a talent leaves'],
+            ['Tracking links on accounts we run only, or wider', 'Decides what we can attribute'],
+            ['The metrics list Charity mentioned', 'Folded into the Friday scoreboard'],
+          ].map(([a, b]) => <div key={a} className="pl-tr"><span>{a}</span><span>{b}</span></div>)}
+        </div>
+      </Sec>
+
+      <section id="signoff" className="pl-sec pl-signsec">
+        <div className="pl-sec-head"><p className="pl-eyebrow"><span className="pl-num">09</span>Your call</p><h2>Sign-off</h2><p className="pl-lead">Three decisions. Once all three are approved, you&rsquo;ll create your dashboard account and the first tasks will be waiting in Approvals.</p></div>
+        <SignOff />
+      </section>
+
+      <footer className="pl-foot">Prepared by Danny, Interim CMO · LUXE Marketing · Confidential</footer>
+    </main>
+  )
+}
