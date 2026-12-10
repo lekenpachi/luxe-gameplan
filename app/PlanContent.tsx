@@ -31,7 +31,7 @@ export default function PlanContent() {
       <nav className="pl-nav" aria-label="Sections">
         <span className="pl-brand">LUXE <i>Marketing</i></span>
         <div>
-          <a href="#read">Read</a><a href="#structure">Structure</a><a href="#runs">How it runs</a><a href="#demo">Dashboard</a><a href="#launch">Launch</a><a href="#flags">Flags</a><a href="#signoff" className="pl-nav-cta">Sign off</a>
+          <a href="#read">Read</a><a href="#structure">Structure</a><a href="#runs">How it runs</a><a href="#demo">Dashboard</a><a href="#launch">Launch</a><a href="#growth">Growth</a><a href="#flags">Flags</a><a href="#signoff" className="pl-nav-cta">Sign off</a>
         </div>
       </nav>
 
@@ -173,7 +173,25 @@ export default function PlanContent() {
         <Gate n="3" q="Can we start executing?" />
       </Sec>
 
-      <Sec id="flags" n="07" kicker="Needs leadership's attention" title="Flags for leadership" lead="The first three matter most.">
+      <Sec id="growth" n="07" kicker="More than Meta ads" title="Growth and paid promotion" lead="Ads are one tool in a bigger kit. We grow three different things, and each one needs a different mix.">
+        <div className="pl-grid3">
+          <div className="pl-card"><span className="pl-tag">Talent</span><b>More fans to each page</b><p>Promo pages and paid shoutouts, creator collabs, cross-promotion between our own talent, community promotion on platforms like Reddit, and brand deals and partnerships, which Kayleigh already runs.</p></div>
+          <div className="pl-card"><span className="pl-tag">LUXE</span><b>More creators to us</b><p>The recruiting site and ads, creator referrals, partnerships with people creators already trust, and a LUXE presence that makes us the agency they want to sign with.</p></div>
+          <div className="pl-card"><span className="pl-tag">iCheck</span><b>More users and placements</b><p>More of our talent placed on iCheck, promotion through their audiences, and paid campaigns where the platforms allow them.</p></div>
+        </div>
+        <h3>From the basics to creative campaigns</h3>
+        <div className="pl-grid2">
+          <div className="pl-card"><b>The basics</b><p>Free growth every talent should have: profiles, links, posting rhythm and cross-promotion.</p></div>
+          <div className="pl-card"><b>Partnerships and collabs</b><p>Brand deals, creator collabs and partner pages that put talent in front of new audiences.</p></div>
+          <div className="pl-card"><b>Paid promotion</b><p>Promo pages, shoutouts and ads, each tested small before we put real money behind it.</p></div>
+          <div className="pl-card"><b>Creative campaigns</b><p>Bigger ideas built around a talent or a moment, for when the basics are in place.</p></div>
+        </div>
+        <p>I keep a working playbook of growth ideas across all four levels. I&rsquo;ll bring forward the ones that fit each talent and each goal as proposals, and the approved ones go into the dashboard as tasks.</p>
+        <div className="pl-card pl-accent"><b>Budgets: nothing is spent without approval.</b><p>For each of the three, I&rsquo;ll propose a small test budget and the number it should move. We run it, report the results on the Friday scoreboard, and scale only what works.</p></div>
+        <div className="pl-decision"><p className="pl-flag-t"><span aria-hidden>🔷</span>Decision for leadership: a test budget for each</p><p>How much we test with each month for talent, LUXE and iCheck, and whether iCheck promotion comes from the marketing budget or iCheck&rsquo;s own.</p></div>
+      </Sec>
+
+      <Sec id="flags" n="08" kicker="Needs leadership's attention" title="Flags for leadership" lead="The first three matter most.">
         <div className="pl-flags">
           <Flag t="1 · Operational security">As Alex&rsquo;s team starts running accounts, logins have to stay out of group chats and stay with LUXE when people leave. We need a LUXE-owned password manager, company emails and phone numbers for the accounts we run, the access register, same-day offboarding, and no passwords in Discord or texts. If some of this exists already, I just need to know what&rsquo;s in place.</Flag>
           <Flag t="2 · Posting on every platform is the next level">Today we advise on talent&rsquo;s Instagram, TikTok and X but don&rsquo;t post on them; Alex&rsquo;s team posts only on platforms like Reddit, Snapchat and Tryst. The agencies we compete with post everywhere. We start with the current setup and grow operations until we can post on Instagram, TikTok and X for Top talent.</Flag>
@@ -184,10 +202,11 @@ export default function PlanContent() {
           <Flag t="7 · Ad platform rules for recruiting">Ad platforms are strict about anything tied to adult content. I&rsquo;ll confirm which allow agency recruiting ads before we design any.</Flag>
           <Flag t="8 · Alex as &ldquo;funnels and tech&rdquo;">On Discord and elsewhere, Alex is known as the &ldquo;funnels and tech&rdquo; person: funnels, links, and support across social platforms. I think that fits the Operations lane in this plan, since whoever runs an account owns its links and its place in the funnel, and platform support is part of setup. I want to make sure we all mean the same thing by his role. If &ldquo;funnels and tech&rdquo; covers more than this plan assumes, tell me and I&rsquo;ll build it in.</Flag>
           <Flag t="9 · The promo group">I noticed a promo group on Discord with other people working in it, and I&rsquo;d like to understand how it fits. Is it another team promoting our talent, or something different that goes by the same name? If it overlaps with marketing, I&rsquo;d like to know why it&rsquo;s set up separately, whether it will use the same content, accounts and links we do, and whether it should come into this structure. The aim is one clear picture of who promotes our talent, so no one doubles up or gets in each other&rsquo;s way.</Flag>
+          <Flag t="10 · Ads are more than Meta ads">Chase asked about Meta ads specifically, so I want to set expectations. Meta&rsquo;s ad rules don&rsquo;t allow links to or logos of adult subscription sites, so Meta ads can&rsquo;t send people straight to a talent&rsquo;s page, and rejected ads can get the ad account restricted. Meta can still work for LUXE, and possibly for iCheck, with careful creative. For talent, most growth will come from promo, collabs, partnerships and brand deals. I&rsquo;d rather say that now than spend on ads that get pulled.</Flag>
         </div>
       </Sec>
 
-      <Sec id="needs" n="08" kicker="The ask" title="What it costs, and what I need">
+      <Sec id="needs" n="09" kicker="The ask" title="What it costs, and what I need">
         <div className="pl-card pl-accent"><b>Nothing new to start.</b><p>The plan runs on the team and the dashboard we already have. Add-ons such as a password manager, phone numbers, the recruiting site and ads are each quoted when we decide to add them, and nothing is bought without your approval.</p></div>
         <div className="pl-table">
           <div className="pl-tr pl-th"><span>Decision</span><span>Why it matters</span></div>
@@ -196,6 +215,7 @@ export default function PlanContent() {
             ['Who sits at each service level', 'Decides who gets Alex’s operations work'],
             ['Confirm Alex’s 50/50 split with iCheck and his “funnels and tech” scope', 'Sets how much operations work we can take on'],
             ['What the promo group does and how it fits', 'Keeps two teams from promoting the same talent'],
+            ['A test budget for talent, LUXE and iCheck', 'Nothing is spent until it’s approved'],
             ['Password manager, company emails and numbers', 'Needed before Alex runs accounts at scale'],
             ['Account ownership and talent permission to post', 'Protects LUXE if a talent leaves'],
             ['Tracking links on accounts we run only, or wider', 'Decides what we can attribute'],
@@ -205,7 +225,7 @@ export default function PlanContent() {
       </Sec>
 
       <section id="signoff" className="pl-sec pl-signsec">
-        <div className="pl-sec-head"><p className="pl-eyebrow"><span className="pl-num">09</span>Your call</p><h2>Sign-off</h2><p className="pl-lead">Three decisions. Once all three are approved, you&rsquo;ll create your dashboard account and the first tasks will be waiting in Approvals.</p></div>
+        <div className="pl-sec-head"><p className="pl-eyebrow"><span className="pl-num">10</span>Your call</p><h2>Sign-off</h2><p className="pl-lead">Three decisions. Once all three are approved, you&rsquo;ll create your dashboard account and the first tasks will be waiting in Approvals.</p></div>
         <SignOff />
       </section>
 

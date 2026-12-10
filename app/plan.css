@@ -150,3 +150,4 @@
 }
 .pl-gatechip b{white-space:nowrap}
 .pl button,.pl input,.pl textarea{font-family:inherit}
+.pl-grid2+p,.pl-grid3+p{margin-top:20px}
