@@ -65,13 +65,13 @@ export default function PlanContent() {
       <Sec id="read" n="01" kicker="Where we stand" title="My read" lead="Marketing has capable people and no system. Over the past week I worked alongside Jaelyn, Kayleigh and Alex, learned what each does day to day, and traced how talent move from signing to support.">
         <div className="pl-grid2">
           {[
-            ['Onboarding is where we win or lose talent.', 'A new signing recently left within a day because another agency reached them first with a plan.'],
+            ['The first days set the tone.', 'Reaching out quickly and showing progress from day one tells talent we’re already working on their growth, so they feel supported from the start.'],
             ['Strategy isn’t connected to execution.', 'Good recommendations get made, but there’s no set route to someone acting on them, and no check on whether they worked.'],
             ['We have execution capacity, but no marketing lane for it.', 'Alex’s team can run accounts, but most of its time goes to iCheck.'],
             ['We don’t measure results.', 'No shared numbers, no central task list, no record of what talent put in place or what changed.'],
             ['We advise, but we don’t operate.', 'We clean up talent’s main accounts but don’t post on them. The agencies we compete with do both.'],
             ['Account access is informal.', 'Logins and verification codes move through texts. That’s slow, and it isn’t secure.'],
-            ['Retention gets less attention than it deserves.', 'Keeping talent heard and answered quickly protects revenue as much as new traffic.'],
+            ['Retention is where we win or lose talent.', 'Most talent we lose leave after experiencing our services. Keeping them heard, answered quickly and seeing results protects revenue as much as new traffic.'],
           ].map(([h, p]) => <div key={h} className="pl-card"><b>{h}</b><p>{p}</p></div>)}
           <div className="pl-card pl-accent"><b>The bottom line</b><p>If LUXE wants to compete with the top agencies, a full-service marketing department isn&rsquo;t optional. The rest of this plan is how I&rsquo;ll build it.</p></div>
         </div>
@@ -118,10 +118,10 @@ export default function PlanContent() {
         <Flag t="Alex's time (pending confirmation)">My understanding from Chase is that Alex splits his time roughly 50/50, half on iCheck and half on marketing. iCheck work stays as it is; this plan only draws on the marketing half. Please confirm the split.</Flag>
 
         <h3>Service levels</h3>
-        <p>Every talent gets onboarding and the consultant treatment. Operations work goes to the talent who matter most to revenue, until the department has the capacity to offer it more widely.</p>
+        <p>Every talent gets onboarding and the consultant treatment. Operations work goes to the talent who matter most to revenue, until the department has the capacity to offer it more widely. Talent Chase sees strong potential in can move up a level before their earnings catch up, so new talent with real upside get the support to get there.</p>
         <div className="pl-grid3 pl-tiers">
           <div className="pl-card"><span className="pl-tag">Standard</span><b>Every talent</b><p>Onboarding, account cleanup and positioning, niche and content direction, regular check-ins with before-and-after tracking.</p></div>
-          <div className="pl-card"><span className="pl-tag">Priority</span><b>Higher earners and talent we most want to keep</b><p>Standard, plus Alex sets them up on new and underused platforms, which they post on themselves.</p></div>
+          <div className="pl-card"><span className="pl-tag">Priority</span><b>Higher earners, talent we most want to keep, and high-potential talent</b><p>Standard, plus Alex sets them up on new and underused platforms, which they post on themselves.</p></div>
           <div className="pl-card pl-accent"><span className="pl-tag">Top</span><b>Our highest earners</b><p>Priority, plus Alex&rsquo;s team posts for them on the platforms we run.</p></div>
         </div>
         <div className="pl-decision"><p className="pl-flag-t"><span aria-hidden>🔷</span>Decision for leadership: who sits at each level</p><p>It&rsquo;s a revenue call, so it&rsquo;s yours. I&rsquo;ll bring a recommended list once the active talent list is in.</p></div>
