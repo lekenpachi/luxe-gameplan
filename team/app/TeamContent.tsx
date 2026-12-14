@@ -39,7 +39,7 @@ const SHOTS: [string, string, string][] = [
   ['content', 'Content', 'Requested, received, ready, posted: the handoff from Kayleigh to Alex.'],
   ['brands', 'Brand deals', 'Each pitch from research to signed, with leadership review built in.'],
   ['reports', 'Daily reports', 'Five lines from everyone by 5 PM PT.'],
-  ['playbooks', 'Playbooks', 'Our approved strategies, grouped by type. Only approved ones are added, and their work goes into Tasks.'],
+  ['playbooks', 'Playbooks', 'Our approved strategies, grouped by type. Shown with the Meta test as it will look once it’s approved.'],
   ['guides', 'Guides', 'Every guide, step by step, right where you work.'],
 ]
 
@@ -191,52 +191,38 @@ export default function TeamContent() {
         <div className="pl-card pl-gap"><b>Why starting numbers matter</b><p>Most of Kayleigh’s work happens on accounts where we won’t ask talent to change their main link, so it can’t carry a tracking link. That doesn’t mean it isn’t working. We measure it with before-and-after: starting numbers at onboarding, compared at every check-in and at 30 days. The starting number is the “before” in every result we report.</p></div>
       </Sec>
 
-      <Sec id="meta" n="07" kicker="Chase’s priority" title="The Meta campaign" lead="Chase wants Meta ads running. We’ll run them the smart way: ads that grow a talent’s mainstream audience, tested small, measured properly, and run through the same structure as everything else.">
-        <p>The Meta ads test is our first playbook. You’ll find it in the dashboard under Playbooks, in the Paid promo group.</p>
-        <div className="pl-status">
-          <span className="pl-chip wait">Talent: confirmed Monday</span>
-          <span className="pl-chip wait">Test budget: confirmed Monday</span>
-          <span className="pl-chip ok">Everything else: ready</span>
-          <span className="pl-chip ok">Target: live Wednesday</span>
-        </div>
+      <Sec id="meta" n="07" kicker="Paid promotion" title="Meta ads: how we run them" lead="Chase wants Meta ads running, and this is how we run every Meta campaign. The details of each test, like the talent, budget and timeline, live in the dashboard under Playbooks once leadership approves it.">
+        <p>The first test is waiting on leadership’s approval. Once it’s approved, you’ll find it in the dashboard under Playbooks, in the Paid promo group.</p>
 
         <h3>The approach</h3>
         <div className="pl-grid3">
-          <div className="pl-card"><b>Grow her Instagram, not her paid page</b><p>Ads send people to the talent’s Instagram profile. In Meta’s terms that’s a Traffic campaign with her Instagram profile as the destination, optimized for profile visits. Her profile does the rest.</p></div>
-          <div className="pl-card"><b>Start small</b><p>One talent, a capped test budget and a fixed run. We learn what works before anyone puts real money behind it.</p></div>
-          <div className="pl-card"><b>Measure everything</b><p>Starting numbers before launch, the numbers every day while it runs, and the results on Friday’s scoreboard.</p></div>
+          <div className="pl-card"><b>Grow her Instagram, never her paid page</b><p>Ads send people to an Instagram profile. In Meta’s terms that’s a Traffic campaign with the Instagram profile as the destination, optimized for profile visits. The profile does the rest. Sending ads to a secondary account rather than her main one is highly recommended, so a flag from the ads can’t touch her main audience. Leadership decides.</p></div>
+          <div className="pl-card"><b>Test many, keep the winners</b><p>Launch 6 to 10 short videos at once within one capped budget. After about 3 days, cut the weakest and keep the winners. Nobody puts real money behind an ad until it has proven itself.</p></div>
+          <div className="pl-card"><b>Measure everything</b><p>The account the ads send people to gets its own tracking link, with our ad spend entered as its promo cost, so cost per subscriber is calculated for us. Starting numbers go in before launch, and results go on Friday’s scoreboard.</p></div>
         </div>
 
-        <h3>The timeline</h3>
-        <div className="pl-grid3">
-          <div className="pl-card"><span className="pl-tag">Monday</span><b>Decisions</b><p>Charity and Chase confirm the talent and the test budget. Kayleigh reaches out to the talent for her written OK the same day.</p></div>
-          <div className="pl-card"><span className="pl-tag">Tuesday</span><b>Setup</b><p>Alex sets up the ad account with Danny. Kayleigh records her starting numbers and gathers content she’s approved. Danny approves the ads, and they’re submitted to Meta by the end of the day.</p></div>
-          <div className="pl-card pl-accent"><span className="pl-tag">Wednesday</span><b>Live</b><p>The ads run as soon as Meta approves them. Alex’s first numbers go in that day’s report, and results land on Friday’s scoreboard.</p></div>
-        </div>
-        <p className="pl-mut pl-small pl-gap">If anything holds us up, like Meta’s review or an account check, Danny hears about it the same day.</p>
-
-        <Flag t="Why our ads never point at OnlyFans">Meta’s ad rules ban adult content in ads, including nudity, near-nudity, sexually suggestive poses and revealing clothing. OnlyFans’ own Terms of Service also tell creators not to promote their account using Google Ads “or any similar advertising platform.” An ad that points at a talent’s OnlyFans puts our ad account and her OnlyFans account at risk, so every ad stays clean and sends people to her Instagram.</Flag>
+        <Flag t="Why our ads never point at OnlyFans">Meta’s ad rules ban adult content in ads, including nudity, near-nudity, sexually suggestive poses and revealing clothing. OnlyFans’ own Terms of Service also tell creators not to promote their account using Google Ads “or any similar advertising platform.” An ad that points at a talent’s OnlyFans puts our ad account and her OnlyFans account at risk, so every ad stays clean and sends people to Instagram.</Flag>
 
         <h3>Who does what</h3>
         <div className="pl-table">
           <div className="pl-tr pl-th"><span>Who</span><span>Their part</span></div>
-          <div className="pl-tr"><span>Danny</span><span>Owns the campaign: strategy, setup instructions, creative and spend approval, and reporting results to leadership.</span></div>
-          <div className="pl-tr"><span>Kayleigh</span><span>The talent side: coordinating with the chosen talent, sourcing content she’s approved, and recording her starting numbers.</span></div>
-          <div className="pl-tr"><span>Alex</span><span>Operations: setting up the ad account and campaigns to Danny’s spec, tracking links, daily monitoring and the numbers.</span></div>
-          <div className="pl-tr"><span>Charity and Chase</span><span>Approve the talent and the test budget before anything goes live.</span></div>
+          <div className="pl-tr"><span>Danny</span><span>Owns every campaign: strategy, setup instructions, approving every ad and dollar, and reporting results to leadership.</span></div>
+          <div className="pl-tr"><span>Kayleigh</span><span>The talent side: her written OK, the content she approves for ads, her starting numbers, and a check that her links are clean.</span></div>
+          <div className="pl-tr"><span>Alex</span><span>Operations: the ad account, campaigns built to Danny’s spec, the tracking link, and daily monitoring and numbers.</span></div>
+          <div className="pl-tr"><span>Charity and Chase</span><span>Approve each test’s talent and budget before anything goes live.</span></div>
         </div>
 
         <h3>Creative rules</h3>
         <div className="pl-grid2 pl-dd">
           <div className="pl-card do"><b>Do</b><List items={[
-            'Clean, everyday content from her niche, like fitness, a day in the life or travel.',
-            'Short vertical video, with two or three variations to compare.',
-            'Captions that sound like her.',
+            'Casual, everyday short vertical videos: outfits, in the car, talking to the camera, things from her niche.',
+            'Light, playful captions that ask a question and invite a reply, like “Where would you take me?”',
+            'Six to ten variations, so we can find the winners.',
             'Only content she has approved for ads.',
           ]} /></div>
           <div className="pl-card dont"><b>Don’t</b><List items={[
             'Nudity, near-nudity, suggestive poses or revealing clothing.',
-            'Sexual language or innuendo.',
+            'Sexual language. Playful is fine; sexual isn’t.',
             'Any mention, username, logo or link of OnlyFans or any subscription site.',
             'Anything she hasn’t approved.',
           ]} /></div>
@@ -244,13 +230,14 @@ export default function TeamContent() {
         <p className="pl-mut pl-small">Danny approves every ad before it’s submitted. When in doubt, leave it out: a rejected ad counts against the account.</p>
 
         <h3>Setup checklist</h3>
-        <p>Alex sets this up with Danny on Tuesday, once the talent and budget are confirmed.</p>
+        <p>Alex sets this up with Danny once a test is approved.</p>
         <ol className="pl-steps">
           {[
             ['A LUXE-owned Business Portfolio', 'Created in Meta Business for LUXE, not on anyone’s personal account. Danny and Alex are admins, with two-factor sign-in on for both.'],
             ['The ad account', 'Created inside the portfolio. Leadership adds the payment method directly in Meta: card details never go through chat or the dashboard.'],
-            ['A spending limit', 'Set the account spending limit to the approved test budget, so it can’t spend a dollar more.'],
-            ['Her Instagram, connected', 'Only with her written OK on file. She approves the request in her own Instagram app. We never ask for her password.'],
+            ['A spending limit', 'Set the account spending limit to the approved budget, so it can’t spend a dollar more.'],
+            ['The Instagram account, connected', 'Only with the talent’s written OK on file. She approves the request in her own Instagram app. We never ask for her password.'],
+            ['A tracking link', 'Created for the account the ads send people to, with our ad spend entered as its promo cost.'],
             ['A clean bill of health', 'Check Account Quality shows no issues before building anything.'],
             ['Logged in Access', 'The portfolio, the ad account and the connected Instagram, with who has access. Never passwords.'],
           ].map(([h, p]) => <li key={h}><b>{h}</b><p>{p}</p></li>)}
@@ -260,26 +247,24 @@ export default function TeamContent() {
         <div className="pl-table">
           <div className="pl-tr pl-th"><span>Setting</span><span>What we use</span></div>
           <div className="pl-tr"><span>Objective</span><span>Traffic</span></div>
-          <div className="pl-tr"><span>Destination</span><span>Her Instagram profile</span></div>
+          <div className="pl-tr"><span>Destination</span><span>The Instagram profile</span></div>
           <div className="pl-tr"><span>Optimized for</span><span>Instagram profile visits</span></div>
-          <div className="pl-tr"><span>Audience</span><span>18 and older. Locations to be confirmed with Danny.</span></div>
+          <div className="pl-tr"><span>Audience</span><span>18 and older, in the locations leadership approves</span></div>
           <div className="pl-tr"><span>Placements</span><span>Instagram</span></div>
-          <div className="pl-tr"><span>Creative</span><span>Two or three approved variations</span></div>
-          <div className="pl-tr"><span>Budget and length</span><span>Confirmed by leadership on Monday</span></div>
+          <div className="pl-tr"><span>Creative</span><span>6 to 10 approved short videos in one ad set</span></div>
+          <div className="pl-tr"><span>Budget</span><span>Set by leadership for each test, with the account’s spending limit to match</span></div>
           <div className="pl-tr"><span>Naming</span><span>luxe-meta-talent-yyyymm-variation, e.g. luxe-meta-ana-202612-a</span></div>
         </div>
         <p className="pl-mut pl-small">Nothing goes live until Danny has reviewed the full campaign.</p>
 
         <h3>Before launch, while it runs, and after</h3>
         <div className="pl-grid3">
-          <div className="pl-card"><span className="pl-tag">Before · Kayleigh</span><p>By Tuesday, record her starting numbers: followers, average likes and comments, profile visits if shown, posts per week. Leadership adds her subscriber count. Check her bio and links are clean, since a Beacons link just cost James his Instagram. Make sure she knows when the ads start.</p></div>
-          <div className="pl-card"><span className="pl-tag">Daily · Alex</span><p>Every morning, check Ads Manager and Account Quality. Put spend, profile visits, cost per visit and new followers in the Numbers line of your daily report.</p></div>
-          <div className="pl-card"><span className="pl-tag">Friday · Danny</span><p>The scoreboard: spend, profile visits, new followers and cost per follower, and the change in her followers and subscribers against her starting numbers.</p></div>
+          <div className="pl-card"><span className="pl-tag">Before · Kayleigh</span><p>Record her starting numbers: followers, average likes and comments, profile visits if shown, posts per week. Leadership adds her subscriber count. Check her bio and links are clean, since a Beacons link just cost James his Instagram. Make sure she knows when the ads start.</p></div>
+          <div className="pl-card"><span className="pl-tag">Daily · Alex</span><p>Every morning, check Ads Manager and Account Quality. Put spend, profile visits, new followers and tracking-link subscribers in the Numbers line of your daily report.</p></div>
+          <div className="pl-card"><span className="pl-tag">Friday · Danny</span><p>The scoreboard: spend, profile visits, new followers, subscribers and cost per subscriber, and the change in her followers and subscribers against her starting numbers.</p></div>
         </div>
 
         <Flag t="Stop rules">Pause everything and tell Danny the same day if an ad is rejected or the account gets a warning, if her Instagram gets any warning or restriction, or if spend reaches the cap. Never resubmit a rejected ad, or open a new ad account to get around a restriction, without Danny. New ad accounts are watched closely, and repeated rejections can get the whole account restricted.</Flag>
-
-        <div className="pl-decision"><p className="pl-flag-t"><span aria-hidden>🔷</span>What we need confirmed on Monday</p><p>Which talent we test with, the test budget and length, the payment method on LUXE’s ad account, the talent’s written OK, whether we add a dedicated tracking link to her setup, and which locations we target. With those in, we set up Tuesday and go live Wednesday.</p></div>
 
         <p className="pl-mut pl-small pl-gap">Meta’s rules: <a href="https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-content" target="_blank" rel="noreferrer">Adult content</a> · <a href="https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-nudity-and-sexual-activity/" target="_blank" rel="noreferrer">Adult nudity and sexual activity</a> · <a href="https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-solicitation-and-sexually-explicit-language/" target="_blank" rel="noreferrer">Adult sexual solicitation</a></p>
       </Sec>

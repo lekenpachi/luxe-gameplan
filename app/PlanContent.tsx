@@ -34,7 +34,7 @@ const SHOTS: [string, string, string][] = [
   ['brands', 'Brand deals', 'Each pitch from research to signed, with leadership review built in.'],
   ['content', 'Content', 'Requested, received, ready, posted: the handoff from Kayleigh to Alex.'],
   ['reports', 'Daily reports', 'Five lines from everyone by 5 PM PT.'],
-  ['playbooks', 'Playbooks', 'Our approved strategies only, grouped by type. Ideas that aren’t approved stay with me until they are.'],
+  ['playbooks', 'Playbooks', 'Our approved strategies only, grouped by type. Shown with the Meta test as it will look once it’s approved.'],
   ['guides', 'Guides', 'Every guide, step by step, where the team works, including how tasks move and tips for using the dashboard.'],
   ['settings', 'Settings', 'Admins change dropdowns, rules and menu names themselves, no developer needed.'],
 ]
@@ -212,7 +212,7 @@ export default function PlanContent() {
           <div className="pl-card"><b>Paid promotion</b><p>Promo pages, shoutouts and ads, each tested small before we put real money behind it.</p></div>
           <div className="pl-card"><b>Creative campaigns</b><p>Bigger ideas built around a talent or a moment, for when the basics are in place.</p></div>
         </div>
-        <p>I keep a working playbook of growth ideas across all four levels. I&rsquo;ll bring forward the ones that fit each talent and each goal as proposals, and the approved ones go into the dashboard as tasks. Approved strategies are kept in the dashboard&rsquo;s Playbooks section, grouped by type, starting with the Meta ads test under Paid promo. Ideas that aren&rsquo;t approved stay with me until they are.</p>
+        <p>I keep a working playbook of growth ideas across all four levels. I&rsquo;ll bring forward the ones that fit each talent and each goal as proposals, and the approved ones go into the dashboard as tasks. Approved strategies are kept in the dashboard&rsquo;s Playbooks section, grouped by type. Ideas that aren&rsquo;t approved stay with me until they are.</p>
         <div className="pl-card pl-accent"><b>Budgets: nothing is spent without approval.</b><p>For each of the three, I&rsquo;ll propose a small test budget and the number it should move. We run it, report the results on the Friday scoreboard, and scale only what works.</p></div>
         <div className="pl-decision"><p className="pl-flag-t"><span aria-hidden>🔷</span>Decision for leadership: a test budget for each</p><p>How much we test with each month for talent, LUXE and iCheck, and whether iCheck promotion comes from the marketing budget or iCheck&rsquo;s own.</p></div>
       </Sec>
