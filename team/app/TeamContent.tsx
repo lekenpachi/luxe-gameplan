@@ -39,7 +39,8 @@ const SHOTS: [string, string, string][] = [
   ['content', 'Content', 'Requested, received, ready, posted: the handoff from Kayleigh to Alex.'],
   ['brands', 'Brand deals', 'Each pitch from research to signed, with leadership review built in.'],
   ['reports', 'Daily reports', 'Five lines from everyone by 5 PM PT.'],
-  ['playbooks', 'Playbooks', 'Every guide, step by step, right where you work.'],
+  ['playbooks', 'Playbooks', 'Our approved strategies, grouped by type. Only approved ones are added, and their work goes into Tasks.'],
+  ['guides', 'Guides', 'Every guide, step by step, right where you work.'],
 ]
 
 export default function TeamContent() {
@@ -129,7 +130,7 @@ export default function TeamContent() {
             ]} />
             <h4>Your dashboard pages</h4>
             <p>Talent, Content, Brand deals, Tasks and Daily reports.</p>
-            <h4>Your guides in Playbooks</h4>
+            <h4>Your guides in the dashboard</h4>
             <p>1 Dashboard quickstart · 3 Cleanup, starting numbers and check-ins · 6 Content handoff · 7 Daily report · 9 How a task moves · 10 Tips and quirks</p>
             <h4>How your work is measured</h4>
             <p>Talent with a current plan, check-ins on time, recommendations adopted, 30-day growth against starting numbers, reply time, and brand deals pitched and closed.</p>
@@ -151,7 +152,7 @@ export default function TeamContent() {
             <p className="pl-mut pl-small">Your iCheck work stays as it is. This lane covers your marketing time.</p>
             <h4>Your dashboard pages</h4>
             <p>Access, Content, Streams, Tasks and Daily reports.</p>
-            <h4>Your guides in Playbooks</h4>
+            <h4>Your guides in the dashboard</h4>
             <p>1 Dashboard quickstart · 4 Account setup · 5 Tracking links · 6 Content handoff · 8 Access and security · 9 How a task moves · 10 Tips and quirks</p>
             <h4>How your work is measured</h4>
             <p>Accounts set up, posts per week, traffic and subscribers through tracking links, stream hours against plan, iCheck placements, and account health.</p>
@@ -173,6 +174,7 @@ export default function TeamContent() {
           <div className="pl-card"><b>Your part</b><p>Propose tasks with a clear “Done when,” keep your own work moving, and set it to Ready for review when it’s finished. Use the “Mine” filter in Tasks to see just yours.</p></div>
           <div className="pl-card"><b>Your daily report</b><p>Five short lines in Daily reports by 5 PM PT every weekday: Done, In progress, Blocked (and what you need), Numbers, and Tomorrow. Danny reviews every one (Guide 7).</p></div>
         </div>
+        <div className="pl-card pl-accent pl-gap"><b>Guides and Playbooks</b><p>Guides are how we do things, step by step. Playbooks are our approved strategies, grouped by type, like paid promo. A strategy only goes into Playbooks once it’s approved, and its work shows up in Tasks.</p></div>
         <h3>A quick tour</h3>
         <div className="pl-shots">
           {SHOTS.map(([f, t, c]) => (
@@ -190,6 +192,7 @@ export default function TeamContent() {
       </Sec>
 
       <Sec id="meta" n="07" kicker="Chase’s priority" title="The Meta campaign" lead="Chase wants Meta ads running. We’ll run them the smart way: ads that grow a talent’s mainstream audience, tested small, measured properly, and run through the same structure as everything else.">
+        <p>The Meta ads test is our first playbook. You’ll find it in the dashboard under Playbooks, in the Paid promo group.</p>
         <div className="pl-status">
           <span className="pl-chip wait">Talent: confirmed Monday</span>
           <span className="pl-chip wait">Test budget: confirmed Monday</span>

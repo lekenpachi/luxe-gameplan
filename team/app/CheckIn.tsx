@@ -11,7 +11,7 @@ export const ITEMS: [string, string][] = [
   ['dashboard', 'The dashboard and how a task moves'],
   ['measure', 'How we measure'],
   ['meta', 'The Meta campaign'],
-  ['guides', 'Read my guides in Playbooks'],
+  ['guides', 'Read my guides in the dashboard'],
 ]
 
 export default function CheckIn() {
