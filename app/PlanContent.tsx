@@ -34,7 +34,7 @@ const SHOTS: [string, string, string][] = [
   ['brands', 'Brand deals', 'Each pitch from research to signed, with leadership review built in.'],
   ['content', 'Content', 'Requested, received, ready, posted: the handoff from Kayleigh to Alex.'],
   ['reports', 'Daily reports', 'Five lines from everyone by 5 PM PT.'],
-  ['playbooks', 'Playbooks', 'Our approved strategies only, grouped by type. Shown with the Meta test as it will look once it’s approved.'],
+  ['playbooks', 'Playbooks', 'Our approved strategies only, grouped by type. Empty until the first one is approved.'],
   ['guides', 'Guides', 'Every guide, step by step, where the team works, including how tasks move and tips for using the dashboard.'],
   ['settings', 'Settings', 'Admins change dropdowns, rules and menu names themselves, no developer needed.'],
 ]

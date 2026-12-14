@@ -42,7 +42,7 @@ const SHOTS: [string, string, string][] = [
   ['content', 'Content', 'Requested, received, ready, posted: the handoff from Kayleigh to Alex.'],
   ['brands', 'Brand deals', 'Each pitch from research to signed, with leadership review built in.'],
   ['reports', 'Daily reports', 'Five lines from everyone by 5 PM PT.'],
-  ['playbooks', 'Playbooks', 'Our approved strategies, grouped by type. Shown with the Meta test as it will look once it’s approved.'],
+  ['playbooks', 'Playbooks', 'Our approved strategies, grouped by type. Empty until the first one is approved.'],
   ['guides', 'Guides', 'Every guide, step by step, right where you work.'],
 ]
 
@@ -64,7 +64,7 @@ export default function TeamContent() {
         <div className="pl-three">
           <div><span className="pl-num">01</span><b>The game plan</b><p>The structure, who owns what, and how every talent moves through the department.</p></div>
           <div><span className="pl-num">02</span><b>The dashboard</b><p>Where all of our work lives now: talent, tasks, approvals, guides and daily reports.</p></div>
-          <div><span className="pl-num">03</span><b>The Meta campaign</b><p>Chase’s priority: how we’ll run it, who does what, and what we need to launch.</p></div>
+          <div><span className="pl-num">03</span><b>The Meta campaign</b><p>Chase’s priority. Why we’re doing it and where it stands. The details unlock once leadership approves it.</p></div>
         </div>
       </header>
 
@@ -137,8 +137,6 @@ export default function TeamContent() {
             <p>1 Dashboard quickstart · 3 Cleanup, starting numbers and check-ins · 6 Content handoff · 7 Daily report · 9 How a task moves · 10 Tips and quirks</p>
             <h4>How your work is measured</h4>
             <p>Talent with a current plan, check-ins on time, recommendations adopted, 30-day growth against starting numbers, reply time, and brand deals pitched and closed.</p>
-            <h4>In the Meta campaign</h4>
-            <p>The talent side: coordinating with the chosen talent, sourcing content, and recording her starting numbers.</p>
           </div>
           <div className="pl-card pl-lane">
             <span className="pl-tag">Operations</span>
@@ -159,8 +157,6 @@ export default function TeamContent() {
             <p>1 Dashboard quickstart · 4 Account setup · 5 Tracking links · 6 Content handoff · 8 Access and security · 9 How a task moves · 10 Tips and quirks</p>
             <h4>How your work is measured</h4>
             <p>Accounts set up, posts per week, traffic and subscribers through tracking links, stream hours against plan, iCheck placements, and account health.</p>
-            <h4>In the Meta campaign</h4>
-            <p>Operations: setting up the ad account and campaigns to spec, tracking links, daily monitoring and the numbers.</p>
           </div>
         </div>
         <div className="pl-card pl-accent pl-gap"><b>Security, for everyone</b><p>Passwords never go in Discord, texts, email or the dashboard. Every account we run is listed on the Access page: platform, handle, who can get in and where the login lives, never the password itself. Anything unusual, like a lockout, a strange login or a ban, gets reported the same day (Guide 8).</p></div>
