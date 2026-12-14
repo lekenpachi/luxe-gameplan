@@ -214,7 +214,7 @@ export default function TeamContent() {
           <div className="pl-tr"><span>Danny</span><span>Owns every campaign: strategy, setup instructions, approving every ad and dollar, and reporting results to leadership.</span></div>
           <div className="pl-tr"><span>Kayleigh</span><span>The talent side: her written OK, the content she approves for ads, her starting numbers, and a check that her links are clean.</span></div>
           <div className="pl-tr"><span>Alex</span><span>Operations: the ad account, campaigns built to Danny’s spec, the tracking link, and daily monitoring and numbers.</span></div>
-          <div className="pl-tr"><span>Charity and Chase</span><span>Approve each test’s talent and budget before anything goes live.</span></div>
+          <div className="pl-tr"><span>Leadership</span><span>Approve each test’s talent and budget before anything goes live.</span></div>
         </div>
 
         <h3>Creative rules</h3>
