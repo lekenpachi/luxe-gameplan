@@ -148,6 +148,7 @@ export default function PlanContent() {
           <div className="pl-card"><b>Escalation</b><p>No action after two check-ins comes to me. Still stuck after I&rsquo;ve spoken with them, it goes to Charity.</p></div>
           <div className="pl-card"><b>Daily rhythm</b><p>Everyone files a five-line report by 5 PM PT. I review them, send leadership a short update, and send a scoreboard every Friday.</p></div>
         </div>
+        <div className="pl-card pl-accent" style={{ marginTop: 14 }}><b>One version of the truth</b><p>This game plan, the team&rsquo;s game plan, the dashboard and its guides, and any meeting notes, scripts or slides always match. When something changes in one of them, whether leadership or the team makes the change, it&rsquo;s updated in all of them the same day.</p></div>
       </Sec>
 
       <Sec id="measure" n="04" kicker="Results, not activity" title="How we measure it" lead="Leadership sees five numbers every Friday, plus growth against starting numbers for the talent we work with, so work a tracking link can’t capture still counts. Behind them, each arm tracks its own in the dashboard.">
