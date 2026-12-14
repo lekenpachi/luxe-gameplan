@@ -7,6 +7,6 @@ export async function POST(req: NextRequest) {
   const url = new URL('/', req.url)
   if (!(await checkPass(pass))) { url.searchParams.set('e', '1'); return NextResponse.redirect(url, 303) }
   const res = NextResponse.redirect(url, 303)
-  res.cookies.set(PLAN_COOKIE, pass, { httpOnly: true, secure: true, sameSite: 'lax', path: '/', maxAge: 60 * 60 * 24 * 14 })
+  res.cookies.set(PLAN_COOKIE, pass, { httpOnly: true, secure: true, sameSite: 'lax', path: '/', maxAge: 60 * 60 * 6 })
   return res
 }

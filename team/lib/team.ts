@@ -1,7 +1,8 @@
 import { cookies } from 'next/headers'
 import { createClient } from '@supabase/supabase-js'
 
-export const TEAM_COOKIE = 'luxe_team'
+// Renamed with the 6-hour limit so passcodes remembered under the old 14-day rule stop working.
+export const TEAM_COOKIE = 'luxe_team_s'
 
 // The passcode and check-ins are handled by Argenté's public team-page functions.
 // This passcode is separate from the leadership game plan's.

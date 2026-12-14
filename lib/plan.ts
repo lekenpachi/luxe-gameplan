@@ -1,7 +1,8 @@
 import { cookies } from 'next/headers'
 import { createClient } from '@supabase/supabase-js'
 
-export const PLAN_COOKIE = 'luxe_plan'
+// Renamed with the 6-hour limit so passcodes remembered under the old 14-day rule stop working.
+export const PLAN_COOKIE = 'luxe_plan_s'
 
 // Passcode and sign-offs are handled by Argenté's public sign-off functions.
 export const argente = () => createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!, { auth: { persistSession: false } })

@@ -181,7 +181,7 @@ export default function TeamContent() {
             <figure key={f} className="pl-shot"><img src={`/media/${f}.jpg`} alt={`${t} screen`} loading="lazy" /><figcaption><b>{t}</b><span>{c}</span></figcaption></figure>
           ))}
         </div>
-        <p className="pl-mut pl-small">Screenshots use sample talent. Your invite comes from Danny: sign in with the email it went to. Not sure where something goes? Ask Danny before logging it somewhere else.</p>
+        <p className="pl-mut pl-small">Screenshots use sample talent. Your invite comes from Danny: sign in with the email it went to. For security, the dashboard signs you out after 4 hours without activity, and this page asks for the passcode again after 6 hours. Not sure where something goes? Ask Danny before logging it somewhere else.</p>
       </Sec>
 
       <Sec id="measure" n="06" kicker="Results, not activity" title="How we measure it" lead="Leadership sees five numbers every Friday, plus growth against starting numbers for every talent we work with.">
