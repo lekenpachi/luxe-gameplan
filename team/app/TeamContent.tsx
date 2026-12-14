@@ -1,5 +1,8 @@
 import CheckIn from './CheckIn'
 
+// The Meta section stays locked (blurred, unreadable) until leadership approves the plan. Set to false to unlock.
+const META_LOCKED = true
+
 const Sec = ({ id, n, kicker, title, lead, children }: { id: string; n: string; kicker: string; title: string; lead?: string; children: React.ReactNode }) => (
   <section id={id} className="pl-sec">
     <div className="pl-sec-head"><p className="pl-eyebrow"><span className="pl-num">{n}</span>{kicker}</p><h2>{title}</h2>{lead && <p className="pl-lead">{lead}</p>}</div>
@@ -191,7 +194,9 @@ export default function TeamContent() {
         <div className="pl-card pl-gap"><b>Why starting numbers matter</b><p>Most of Kayleigh’s work happens on accounts where we won’t ask talent to change their main link, so it can’t carry a tracking link. That doesn’t mean it isn’t working. We measure it with before-and-after: starting numbers at onboarding, compared at every check-in and at 30 days. The starting number is the “before” in every result we report.</p></div>
       </Sec>
 
-      <Sec id="meta" n="07" kicker="Paid promotion" title="Meta ads: how we run them" lead="Chase wants Meta ads running, and this is how we run every Meta campaign. The details of each test, like the talent, budget and timeline, live in the dashboard under Playbooks once leadership approves it.">
+      <Sec id="meta" n="07" kicker="Paid promotion" title="Meta ads: how we run them" lead={META_LOCKED ? 'Chase wants Meta ads running. The plan is being finalized with leadership, and this section unlocks as soon as it’s approved.' : 'Chase wants Meta ads running, and this is how we run every Meta campaign. The details of each test, like the talent, budget and timeline, live in the dashboard under Playbooks once leadership approves it.'}>
+        <div className={META_LOCKED ? 'pl-lockwrap' : undefined}>
+        <div className={META_LOCKED ? 'pl-locked' : undefined} aria-hidden={META_LOCKED || undefined} inert={META_LOCKED || undefined}>
         <p>The first test is waiting on leadership’s approval. Once it’s approved, you’ll find it in the dashboard under Playbooks, in the Paid promo group.</p>
 
         <h3>The approach</h3>
@@ -267,6 +272,9 @@ export default function TeamContent() {
         <Flag t="Stop rules">Pause everything and tell Danny the same day if an ad is rejected or the account gets a warning, if her Instagram gets any warning or restriction, or if spend reaches the cap. Never resubmit a rejected ad, or open a new ad account to get around a restriction, without Danny. New ad accounts are watched closely, and repeated rejections can get the whole account restricted.</Flag>
 
         <p className="pl-mut pl-small pl-gap">Meta’s rules: <a href="https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-content" target="_blank" rel="noreferrer">Adult content</a> · <a href="https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-nudity-and-sexual-activity/" target="_blank" rel="noreferrer">Adult nudity and sexual activity</a> · <a href="https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-solicitation-and-sexually-explicit-language/" target="_blank" rel="noreferrer">Adult sexual solicitation</a></p>
+        </div>
+        {META_LOCKED && <div className="pl-lockcard" role="status"><span aria-hidden>🔒</span><b>Being finalized with leadership</b><p>This section unlocks once the Meta plan is approved. Nothing to study here yet.</p></div>}
+        </div>
       </Sec>
 
       <section id="checkin" className="pl-sec pl-signsec">

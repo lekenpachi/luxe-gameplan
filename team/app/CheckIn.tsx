@@ -10,7 +10,7 @@ export const ITEMS: [string, string][] = [
   ['alex', 'Alex’s lane'],
   ['dashboard', 'The dashboard and how a task moves'],
   ['measure', 'How we measure'],
-  ['meta', 'The Meta campaign'],
+  ['meta', 'The Meta campaign (once it unlocks)'],
   ['guides', 'Read my guides in the dashboard'],
 ]
 
