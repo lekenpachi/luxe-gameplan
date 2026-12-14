@@ -56,10 +56,11 @@ export default function Hub() {
       <section className="hb-ask">
         <p className="pl-eyebrow">What I need from you</p>
         <ol>
-          <li><b>A YES on the Meta test:</b> the talent, the budget (I recommend $20 a day, capped at $280), and her main or a secondary account. Setup starts the next day.</li>
-          <li><b>The green light to move the team onto the dashboard this week,</b> starting with the team kickoff.</li>
-          <li><b>The email you want for your dashboard login,</b> so I can send your invite.</li>
+          <li><b>A green light on the game plans:</b> the executive game plan and the team game plan, so the department runs the way they lay out.</li>
+          <li><b>A green light on the dashboard,</b> so we run everything on it and move the team over this week.</li>
+          <li><b>Your thoughts on the Meta ads brief.</b> If you want us to run the test, a YES with the talent, the budget (I recommend $20 a day, capped at $280), and her main or a secondary account.</li>
         </ol>
+        <p className="pl-mut">If you want your own dashboard login, send me the email you&rsquo;d like to use.</p>
         <p className="pl-mut">Reply in the chat or text me. Questions about any of it, just ask. &mdash; Danny</p>
       </section>
     </main>
