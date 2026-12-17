@@ -40,7 +40,7 @@ export default function CheckIn() {
       <div className="pl-done">
         <p className="pl-eyebrow">Check-in sent</p>
         <h3>Thanks, {name.trim().split(' ')[0]}. Danny has it.</h3>
-        <p>{done.length === ITEMS.length ? 'You’ve covered everything.' : `You’ve covered ${done.length} of ${ITEMS.length}. Send another check-in when you finish the rest.`} We’ll talk through your questions on Friday.</p>
+        <p>{done.length === ITEMS.length ? 'You’ve covered everything.' : `You’ve covered ${done.length} of ${ITEMS.length}. Send another check-in when you finish the rest.`} We’ll talk through your questions on Monday.</p>
       </div>
     )
   }
@@ -58,7 +58,7 @@ export default function CheckIn() {
           ))}
         </div>
       </fieldset>
-      <label className="pl-field">Questions or concerns for Friday (optional)<textarea value={questions} onChange={(e) => setQuestions(e.target.value)} rows={4} maxLength={4000} /></label>
+      <label className="pl-field">Questions or concerns for Monday (optional)<textarea value={questions} onChange={(e) => setQuestions(e.target.value)} rows={4} maxLength={4000} /></label>
       <label className="pl-field">Your name<input value={name} onChange={(e) => setName(e.target.value)} maxLength={80} autoComplete="name" /></label>
       {err && <p className="pl-err">{err}</p>}
       <button className="pl-btn" disabled={busy}>{busy ? 'Sending…' : 'Send my check-in'}</button>
