@@ -63,7 +63,7 @@ export default function PlanContent() {
         <p className="pl-mut pl-small">Three decisions, made at the bottom of this page. Once they&rsquo;re approved, every task after that is approved inside the dashboard.</p>
       </header>
 
-      <Sec id="read" n="01" kicker="Where we stand" title="My read" lead="Marketing has capable people and no system. Over the past week I worked alongside Jaelyn, Kayleigh and Alex, learned what each does day to day, and traced how talent move from signing to support.">
+      <Sec id="read" n="01" kicker="Where we stand" title="My read" lead="Marketing has capable people and no system. Over the past week I worked alongside the onboarding lead, Kayleigh and Alex, learned what each does day to day, and traced how talent move from signing to support.">
         <div className="pl-grid2">
           {[
             ['The first days set the tone.', 'Reaching out quickly and showing progress from day one tells talent we’re already working on their growth, so they feel supported from the start.'],
@@ -83,7 +83,7 @@ export default function PlanContent() {
         <div className="pl-org">
           <div className="pl-org-lead"><b>Danny · Strategy and leadership</b><span>Sets priorities, reviews all work, holds every arm to the standard</span></div>
           <div className="pl-org-arms">
-            <div><b>Onboarding</b><i>Jaelyn</i><span>Logs every signing and hands talent to Kayleigh within 24 hours</span></div>
+            <div><b>Onboarding</b><i>To be confirmed</i><span>Logs every signing and hands talent to Kayleigh within 24 hours</span></div>
             <div><b>Social media consultant</b><i>Kayleigh</i><span>The talent relationship, cleanup, niches, content direction and brand deals</span></div>
             <div><b>Operations</b><i>Alex</i><span>Runs the accounts we run: setup, posting, streaming, iCheck placement</span></div>
           </div>
@@ -132,8 +132,8 @@ export default function PlanContent() {
       <Sec id="runs" n="03" kicker="Execution" title="How it runs" lead="Every talent goes through the same steps in the same order, and every step is logged in the dashboard. If it isn't in the dashboard, it isn't in the system.">
         <ol className="pl-steps">
           {[
-            ['Signing day', 'Jaelyn', 'Sends the onboarding questionnaire and logs the signing with the time it happened.'],
-            ['Within 24 hours', 'Jaelyn to Kayleigh', 'The answers go to Kayleigh, and Kayleigh makes first contact.'],
+            ['Signing day', 'Onboarding', 'Sends the onboarding questionnaire and logs the signing with the time it happened.'],
+            ['Within 24 hours', 'Onboarding to Kayleigh', 'The answers go to Kayleigh, and Kayleigh makes first contact.'],
             ['Within 72 hours', 'Kayleigh, reviewed by me', 'A written plan: cleanup, niche, content direction, first priorities. Starting numbers recorded.'],
             ['Service level set', 'Me, approved by leadership', 'Priority and Top talent go to Alex.'],
             ['Operations', 'Alex', 'Sets up accounts on new platforms and, for Top talent, posts on the accounts we run.'],
@@ -188,7 +188,7 @@ export default function PlanContent() {
 
       <Sec id="launch" n="06" kicker="No long roadmap" title="Launch sequence" lead="Once we have the green light, we work through these steps in order, and each one sets up the next.">
         <ol className="pl-launch">
-          {['Leadership confirms the active talent list.', 'Every talent goes into the dashboard, with a service level once approved.', 'The team gets the walkthrough video and the written guides.', 'Kayleigh updates every talent: last check-in, content sheet, niche, starting numbers, next check-in.', 'Jaelyn’s questionnaire and onboarding steps are finalized and tied to the dashboard.', 'Alex sets up approved accounts, with tracking links on every account we run.', 'The password manager, company emails and numbers, and the access register.', 'Daily reports start; the first Friday scoreboard follows that week.', 'The recruiting site and ad mockups come to you for review.'].map((s) => <li key={s}>{s}</li>)}
+          {['Leadership confirms the active talent list.', 'Every talent goes into the dashboard, with a service level once approved.', 'The team gets the walkthrough video and the written guides.', 'Kayleigh updates every talent: last check-in, content sheet, niche, starting numbers, next check-in.', 'The onboarding questionnaire and steps are finalized and tied to the dashboard.', 'Alex sets up approved accounts, with tracking links on every account we run.', 'The password manager, company emails and numbers, and the access register.', 'Daily reports start; the first Friday scoreboard follows that week.', 'The recruiting site and ad mockups come to you for review.'].map((s) => <li key={s}>{s}</li>)}
         </ol>
         <h3>What success looks like after 30 days</h3>
         <ul className="pl-checks">

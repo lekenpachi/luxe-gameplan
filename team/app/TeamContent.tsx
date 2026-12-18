@@ -15,8 +15,8 @@ const Flag = ({ t, children }: { t: string; children: React.ReactNode }) => (
 const List = ({ items }: { items: string[] }) => <ul className="pl-ul">{items.map((i) => <li key={i}>{i}</li>)}</ul>
 
 const STEPS: [string, string, string][] = [
-  ['Signing day', 'Jaelyn', 'Sends the onboarding questionnaire and logs the signing with the time it happened.'],
-  ['Within 24 hours', 'Jaelyn to Kayleigh', 'The answers go to Kayleigh, and Kayleigh makes first contact.'],
+  ['Signing day', 'Onboarding', 'Sends the onboarding questionnaire and logs the signing with the time it happened.'],
+  ['Within 24 hours', 'Onboarding to Kayleigh', 'The answers go to Kayleigh, and Kayleigh makes first contact.'],
   ['Within 72 hours', 'Kayleigh, reviewed by Danny', 'A written plan: cleanup, niche, content direction, first priorities. Starting numbers recorded.'],
   ['Service level set', 'Danny, approved by leadership', 'Priority and Top talent go to Alex.'],
   ['Operations', 'Alex', 'Sets up accounts on new platforms and, for Top talent, posts on the accounts we run.'],
@@ -85,7 +85,7 @@ export default function TeamContent() {
         <div className="pl-org">
           <div className="pl-org-lead"><b>Danny · Strategy and leadership</b><span>Sets priorities, reviews every plan before it goes out, and reports to leadership</span></div>
           <div className="pl-org-arms">
-            <div><b>Onboarding</b><i>Jaelyn</i><span>Logs every signing and hands talent to Kayleigh within 24 hours</span></div>
+            <div><b>Onboarding</b><i>To be confirmed</i><span>Logs every signing and hands talent to Kayleigh within 24 hours</span></div>
             <div><b>Social media consultant</b><i>Kayleigh</i><span>The talent relationship: cleanup, niche, content direction and brand deals</span></div>
             <div><b>Operations</b><i>Alex</i><span>Runs the accounts we run: setup, posting, streaming and iCheck placement</span></div>
           </div>
@@ -124,7 +124,7 @@ export default function TeamContent() {
             <p className="pl-lane-sum">You own the talent relationship.</p>
             <h4>What you own</h4>
             <List items={[
-              'First contact within 24 hours of Jaelyn’s handoff.',
+              'First contact within 24 hours of the onboarding handoff.',
               'A written plan within 72 hours, reviewed by Danny before it goes out.',
               'Starting numbers recorded before any changes.',
               'Check-ins logged with what changed and the next date.',
