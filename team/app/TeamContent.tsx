@@ -59,7 +59,7 @@ export default function TeamContent() {
       <header className="pl-hero">
         <p className="pl-eyebrow">LUXE Marketing · Team game plan</p>
         <h1>How we work <em>now</em></h1>
-        <p className="pl-lead">Everything from the kickoff, in one place. Study it by <b>Monday</b>, send your check-in at the bottom, and on <b>Monday</b> we’ll meet briefly to hear what’s working and what isn’t.</p>
+        <p className="pl-lead">Everything from the kickoff, in one place. Study it by <b>Monday</b>, send your check-in at the bottom, and on <b>Tuesday</b> we’ll meet briefly to hear what’s working and what isn’t.</p>
         <div className="pl-hero-cta"><a className="pl-btn" href="#plan">Start reading</a><a className="pl-btn ghost" href="#dashboard">Watch the walkthrough</a></div>
         <div className="pl-three">
           <div><span className="pl-num">01</span><b>The game plan</b><p>The structure, who owns what, and how every talent moves through the department.</p></div>
@@ -274,7 +274,7 @@ export default function TeamContent() {
       </Sec>
 
       <section id="checkin" className="pl-sec pl-signsec">
-        <div className="pl-sec-head"><p className="pl-eyebrow"><span className="pl-num">08</span>By Monday</p><h2>Your check-in</h2><p className="pl-lead">Tick what you’ve studied and send any questions or concerns. Danny will see them before Monday’s check-in. You can send it more than once as you go.</p></div>
+        <div className="pl-sec-head"><p className="pl-eyebrow"><span className="pl-num">08</span>By Monday</p><h2>Your check-in</h2><p className="pl-lead">Tick what you’ve studied and send any questions or concerns. Danny will see them before Tuesday’s check-in. You can send it more than once as you go.</p></div>
         <CheckIn />
       </section>
 
