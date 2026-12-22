@@ -75,7 +75,7 @@ export default function TeamContent() {
             ['Good advice needs follow-through.', 'Recommendations get made, but there hasn’t been a set route to acting on them, or a check on whether they worked.'],
             ['We need to show results, not just activity.', 'Starting numbers, check-ins and tracking links let us prove what our work does for each talent.'],
             ['Retention is where we win or lose talent.', 'Most talent we lose leave after experiencing our services. Keeping them heard, answered quickly and seeing results protects revenue as much as new traffic does.'],
-            ['Logins need to stay safe.', 'Passwords and verification codes moving through texts and Discord is slow and risky. They stay out of chats from here on.'],
+            ['Logins need to stay safe as we grow.', 'The current setup works for now. As we scale, passwords and verification codes move out of texts and Discord into something stronger.'],
           ].map(([h, p]) => <div key={h} className="pl-card"><b>{h}</b><p>{p}</p></div>)}
           <div className="pl-card pl-accent"><b>What this means for you</b><p>One place for your work, a clear lane, and credit for what you do, because it’s all recorded.</p></div>
         </div>
@@ -159,7 +159,7 @@ export default function TeamContent() {
             <p>Accounts set up, posts per week, traffic and subscribers through tracking links, stream hours against plan, iCheck placements, and account health.</p>
           </div>
         </div>
-        <div className="pl-card pl-accent pl-gap"><b>Security, for everyone</b><p>Passwords never go in Discord, texts, email or the dashboard. Every account we run is recorded: platform, handle and who can get in, never the password itself. For now, list new ones in your daily report. Anything unusual, like a lockout, a strange login or a ban, gets reported the same day (Guide 8).</p></div>
+        <div className="pl-card pl-accent pl-gap"><b>Security, for everyone</b><p>Passwords never go in the dashboard. For now logins stay in Alex’s current setup; as we grow, they move out of Discord, texts and email. Every account we run is recorded: platform, handle and who can get in, never the password itself. For now, list new ones in your daily report. Anything unusual, like a lockout, a strange login or a ban, gets reported the same day (Guide 8).</p></div>
       </Sec>
 
       <Sec id="dashboard" n="05" kicker="Where the work lives" title="The dashboard" lead="One place for every talent, task, approval and report. Start with the walkthrough, then click around: everything you add can be edited later.">
