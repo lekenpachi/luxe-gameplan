@@ -109,8 +109,8 @@ export default function TeamContent() {
         </ol>
         <div className="pl-grid2">
           <div className="pl-card"><b>Content handoff</b><p>Kayleigh gets content from the talent and logs it; Alex posts from what’s marked Ready. Requests run through the dashboard, not group chats.</p></div>
-          <div className="pl-card"><b>Keeping talent</b><p>Talent messages get answered the same business day. A talent who goes quiet, misses two check-ins or raises a complaint is marked At risk, and Danny contacts them within one business day.</p></div>
-          <div className="pl-card"><b>Escalation</b><p>No action after two check-ins comes to Danny. Still stuck after he’s spoken with them, it goes to Charity.</p></div>
+          <div className="pl-card"><b>Keeping talent</b><p>Talent messages get answered the same business day. A talent who goes quiet, misses two check-ins or raises a complaint is marked At risk, and Kayleigh brings it to Charity within one business day.</p></div>
+          <div className="pl-card"><b>Escalation</b><p>No action after two check-ins comes to Danny. Still stuck, it goes to Charity.</p></div>
           <div className="pl-card"><b>Working with Sales</b><p>We bring more fans to each talent’s page and keep talent with Luxe; Sales turns those fans into revenue. Positioning changes go to Sales, and warning signs travel both ways.</p></div>
         </div>
         <div className="pl-card pl-accent pl-gap"><b>One version of the truth</b><p>The game plan, the dashboard and its guides, and any meeting notes, scripts or slides always match. When something changes in one of them, it’s updated in all of them the same day. If you change something, or spot something that’s out of date, tell Danny.</p></div>
