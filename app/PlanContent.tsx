@@ -34,7 +34,7 @@ const SHOTS: [string, string, string][] = [
   ['brands', 'Brand deals', 'Each pitch from research to signed, with leadership review built in.'],
   ['content', 'Content', 'Requested, received, ready, posted: the handoff from Kayleigh to Alex.'],
   ['reports', 'Daily reports', 'Five lines from everyone by 5 PM PT.'],
-  ['playbooks', 'Playbooks', 'Our approved strategies only, grouped by type. Empty until the first one is approved.'],
+  ['playbooks', 'Playbooks', 'Our approved strategies only, grouped by type.'],
   ['guides', 'Guides', 'Every guide, step by step, where the team works, including how tasks move and tips for using the dashboard.'],
   ['settings', 'Settings', 'Admins change dropdowns, rules and menu names themselves, no developer needed.'],
 ]
@@ -183,7 +183,7 @@ export default function PlanContent() {
             <figure key={f} className="pl-shot"><img src={`/media/${f}.jpg`} alt={`${t} screen`} loading="lazy" /><figcaption><b>{t}</b><span>{c}</span></figcaption></figure>
           ))}
         </div>
-        <p className="pl-mut pl-small">Shown with sample talent. The real roster loads once the plan is approved.</p>
+        <p className="pl-mut pl-small">Shown with sample talent.</p>
       </Sec>
 
       <Sec id="launch" n="06" kicker="No long roadmap" title="Launch sequence" lead="Once we have the green light, we work through these steps in order, and each one sets up the next.">
@@ -222,7 +222,7 @@ export default function PlanContent() {
           <Flag t="1 · Operational security">Alex&rsquo;s current setup works for now, and we build on top of it. As we scale, logins should stay with Luxe when people leave, so in time we&rsquo;ll want a Luxe-owned password manager, company emails and phone numbers for the accounts we run, a record of who can get into what, same-day offboarding, and passwords out of Discord and texts. If some of this exists already, I just need to know what&rsquo;s in place.</Flag>
           <Flag t="2 · Posting on every platform is the next level">Today we advise on talent&rsquo;s Instagram, TikTok and X but don&rsquo;t post on them; Alex&rsquo;s team posts only on platforms like Reddit, Snapchat and Tryst. The agencies we compete with post everywhere. We start with the current setup and grow operations until we can post on Instagram, TikTok and X for Top talent.</Flag>
           <Flag t="3 · Who owns the accounts we create">If a talent leaves, does Luxe keep the accounts we built and ran, or do they go with her? We also need written permission from each talent before we post on her behalf. This may belong in the talent contract.</Flag>
-          <Flag t="4 · Tracking links and attribution">I recommend tracking links on every account Alex runs, but not asking talent to change their main link right now. Some of our impact will show up as growth rather than attributed revenue. Talent have already asked whether this work is being done for them, so visible results matter.</Flag>
+          <Flag t="4 · Tracking links and attribution">I recommend tracking links on every new account Alex sets up, leaving the accounts he already runs as they are, and not asking talent to change their main link right now. Some of our impact will show up as growth rather than attributed revenue. Talent have already asked whether this work is being done for them, so visible results matter.</Flag>
           <Flag t="5 · Alex's capacity">At roughly half his time, there&rsquo;s a limit to how many Top talent Alex can post for. I&rsquo;ll propose a cap after the first two weeks.</Flag>
           <Flag t="6 · Putting more talent on iCheck">Placing more of our talent on iCheck gives them exposure and brings more users to iCheck. If we aren&rsquo;t doing it for every suitable talent, we should be.</Flag>
           <Flag t="7 · Ad platform rules for recruiting">Ad platforms are strict about anything tied to adult content. I&rsquo;ll confirm which allow agency recruiting ads before we design any.</Flag>

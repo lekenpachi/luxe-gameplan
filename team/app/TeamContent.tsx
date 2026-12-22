@@ -42,7 +42,7 @@ const SHOTS: [string, string, string][] = [
   ['content', 'Content', 'Requested, received, ready, posted: the handoff from Kayleigh to Alex.'],
   ['brands', 'Brand deals', 'Each pitch from research to signed, with leadership review built in.'],
   ['reports', 'Daily reports', 'Five lines from everyone by 5 PM PT.'],
-  ['playbooks', 'Playbooks', 'Our approved strategies, grouped by type. Empty until the first one is approved.'],
+  ['playbooks', 'Playbooks', 'Our approved strategies, grouped by type.'],
   ['guides', 'Guides', 'Every guide, step by step, right where you work.'],
 ]
 
@@ -146,7 +146,7 @@ export default function TeamContent() {
             <List items={[
               'Setting up accounts on new platforms for Priority and Top talent.',
               'Posting for Top talent, from content marked Ready.',
-              'A tracking link on every account we run.',
+              'A tracking link on every new account we set up.',
               'Stream schedules and iCheck placements.',
               'A weekly health check on every account, with bans, locks or flags reported the same day.',
             ]} />
