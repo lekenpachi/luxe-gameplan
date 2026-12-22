@@ -152,14 +152,14 @@ export default function TeamContent() {
             ]} />
             <p className="pl-mut pl-small">Your iCheck work stays as it is. This lane covers your marketing time.</p>
             <h4>Your dashboard pages</h4>
-            <p>Access, Content, Streams, Tasks and Daily reports.</p>
+            <p>Content, Streams, Tasks and Daily reports.</p>
             <h4>Your guides in the dashboard</h4>
             <p>1 Dashboard quickstart · 4 Account setup · 5 Tracking links · 6 Content handoff · 8 Access and security · 9 How a task moves · 10 Tips and quirks</p>
             <h4>How your work is measured</h4>
             <p>Accounts set up, posts per week, traffic and subscribers through tracking links, stream hours against plan, iCheck placements, and account health.</p>
           </div>
         </div>
-        <div className="pl-card pl-accent pl-gap"><b>Security, for everyone</b><p>Passwords never go in Discord, texts, email or the dashboard. Every account we run is listed on the Access page: platform, handle, who can get in and where the login lives, never the password itself. Anything unusual, like a lockout, a strange login or a ban, gets reported the same day (Guide 8).</p></div>
+        <div className="pl-card pl-accent pl-gap"><b>Security, for everyone</b><p>Passwords never go in Discord, texts, email or the dashboard. Every account we run is recorded: platform, handle and who can get in, never the password itself. For now, list new ones in your daily report. Anything unusual, like a lockout, a strange login or a ban, gets reported the same day (Guide 8).</p></div>
       </Sec>
 
       <Sec id="dashboard" n="05" kicker="Where the work lives" title="The dashboard" lead="One place for every talent, task, approval and report. Start with the walkthrough, then click around: everything you add can be edited later.">
