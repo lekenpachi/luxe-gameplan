@@ -145,7 +145,7 @@ export default function PlanContent() {
           <div className="pl-card"><b>Prioritize, then close the loop</b><p>Each plan leads with the few changes that matter most. At every check-in we log what was adopted, how consistently they&rsquo;re posting, and what moved.</p></div>
           <div className="pl-card"><b>Content handoff</b><p>Kayleigh gets content from talent and logs it; Alex posts from what&rsquo;s marked ready. Requests run through the dashboard, not group chats.</p></div>
           <div className="pl-card"><b>Working with Sales</b><p>Marketing brings more fans to each talent&rsquo;s page and keeps talent with Luxe; Sales turns those fans into revenue. Positioning changes go to Sales, Sales confirms our numbers every Monday, and warning signs travel both ways.</p></div>
-          <div className="pl-card"><b>Keeping talent</b><p>Talent messages are answered the same business day. A talent who goes quiet, misses two check-ins or raises a complaint is marked At risk, and Kayleigh brings it to Charity within one business day.</p></div>
+          <div className="pl-card"><b>Keeping talent</b><p>Talent messages are answered the same business day. A talent who goes quiet, misses two check-ins or raises a complaint is marked At risk, and a team member follows up within one business day.</p></div>
           <div className="pl-card"><b>Escalation</b><p>No action after two check-ins comes to me. Still stuck, it goes to Charity.</p></div>
           <div className="pl-card"><b>Daily rhythm</b><p>Everyone files a five-line report by 5 PM PT. I review them, send leadership a short update, and send a scoreboard every Monday.</p></div>
         </div>

@@ -109,7 +109,7 @@ export default function TeamContent() {
         </ol>
         <div className="pl-grid2">
           <div className="pl-card"><b>Content handoff</b><p>Kayleigh gets content from the talent and logs it; Alex posts from what’s marked Ready. Requests run through the dashboard, not group chats.</p></div>
-          <div className="pl-card"><b>Keeping talent</b><p>Talent messages get answered the same business day. A talent who goes quiet, misses two check-ins or raises a complaint is marked At risk, and Kayleigh brings it to Charity within one business day.</p></div>
+          <div className="pl-card"><b>Keeping talent</b><p>Talent messages get answered the same business day. A talent who goes quiet, misses two check-ins or raises a complaint is marked At risk, and a team member follows up within one business day.</p></div>
           <div className="pl-card"><b>Escalation</b><p>No action after two check-ins comes to Danny. Still stuck, it goes to Charity.</p></div>
           <div className="pl-card"><b>Working with Sales</b><p>We bring more fans to each talent’s page and keep talent with Luxe; Sales turns those fans into revenue. Positioning changes go to Sales, and warning signs travel both ways.</p></div>
         </div>
