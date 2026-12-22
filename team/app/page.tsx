@@ -3,7 +3,7 @@ import { teamUnlocked } from '@/lib/team'
 import TeamContent from './TeamContent'
 import './plan.css'
 
-export const metadata: Metadata = { title: 'LUXE Marketing · Team Game Plan' }
+export const metadata: Metadata = { title: 'Luxe Marketing · Team Game Plan' }
 export const dynamic = 'force-dynamic'
 
 export default async function TeamPage({ searchParams }: { searchParams: Promise<{ e?: string }> }) {
@@ -13,7 +13,7 @@ export default async function TeamPage({ searchParams }: { searchParams: Promise
     return (
       <main className="pl pl-gate">
         <form method="post" action="/unlock" className="pl-gate-card">
-          <p className="pl-eyebrow">LUXE Marketing · Team</p>
+          <p className="pl-eyebrow">Luxe Marketing · Team</p>
           <h1>Team Game Plan</h1>
           <p className="pl-mut">Enter the passcode Danny sent you.</p>
           <input name="passcode" type="password" autoComplete="current-password" aria-label="Passcode" placeholder="Passcode" required autoFocus />

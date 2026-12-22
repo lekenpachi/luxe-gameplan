@@ -50,9 +50,9 @@ export default function PlanContent() {
       </nav>
 
       <header className="pl-hero">
-        <p className="pl-eyebrow">LUXE Marketing · Confidential</p>
+        <p className="pl-eyebrow">Luxe Marketing · Confidential</p>
         <h1>The Marketing Department<br /><em>Game Plan</em></h1>
-        <p className="pl-lead">LUXE has the people to run a real marketing department. This plan gives it the structure, one shared process, and one place to run it all.</p>
+        <p className="pl-lead">Luxe has the people to run a real marketing department. This plan gives it the structure, one shared process, and one place to run it all.</p>
         <p className="pl-mut">Prepared by Danny, Interim CMO · December 2026</p>
         <div className="pl-hero-cta"><a className="pl-btn" href="#read">Read the plan</a><a className="pl-btn ghost" href="#demo">Watch the demo</a></div>
         <div className="pl-three">
@@ -74,7 +74,7 @@ export default function PlanContent() {
             ['Account access is informal.', 'Logins and verification codes move through texts. That’s slow, and it isn’t secure.'],
             ['Retention is where we win or lose talent.', 'Most talent we lose leave after experiencing our services. Keeping them heard, answered quickly and seeing results protects revenue as much as new traffic.'],
           ].map(([h, p]) => <div key={h} className="pl-card"><b>{h}</b><p>{p}</p></div>)}
-          <div className="pl-card pl-accent"><b>The bottom line</b><p>If LUXE wants to compete with the top agencies, a full-service marketing department isn&rsquo;t optional. The rest of this plan is how I&rsquo;ll build it.</p></div>
+          <div className="pl-card pl-accent"><b>The bottom line</b><p>If Luxe wants to compete with the top agencies, a full-service marketing department isn&rsquo;t optional. The rest of this plan is how I&rsquo;ll build it.</p></div>
         </div>
         <Gate n="1" q="Is this read correct?" />
       </Sec>
@@ -144,7 +144,7 @@ export default function PlanContent() {
         <div className="pl-grid2">
           <div className="pl-card"><b>Prioritize, then close the loop</b><p>Each plan leads with the few changes that matter most. At every check-in we log what was adopted, how consistently they&rsquo;re posting, and what moved.</p></div>
           <div className="pl-card"><b>Content handoff</b><p>Kayleigh gets content from talent and logs it; Alex posts from what&rsquo;s marked ready. Requests run through the dashboard, not group chats.</p></div>
-          <div className="pl-card"><b>Working with Sales</b><p>Marketing brings more fans to each talent&rsquo;s page and keeps talent with LUXE; Sales turns those fans into revenue. Positioning changes go to Sales, Sales confirms our numbers every Friday, and warning signs travel both ways.</p></div>
+          <div className="pl-card"><b>Working with Sales</b><p>Marketing brings more fans to each talent&rsquo;s page and keeps talent with Luxe; Sales turns those fans into revenue. Positioning changes go to Sales, Sales confirms our numbers every Friday, and warning signs travel both ways.</p></div>
           <div className="pl-card"><b>Keeping talent</b><p>Talent messages are answered the same business day. A talent who goes quiet, misses two check-ins or raises a complaint is marked At risk, and I contact them within one business day.</p></div>
           <div className="pl-card"><b>Escalation</b><p>No action after two check-ins comes to me. Still stuck after I&rsquo;ve spoken with them, it goes to Charity.</p></div>
           <div className="pl-card"><b>Daily rhythm</b><p>Everyone files a five-line report by 5 PM PT. I review them, send leadership a short update, and send a scoreboard every Friday.</p></div>
@@ -202,7 +202,7 @@ export default function PlanContent() {
       <Sec id="growth" n="07" kicker="More than Meta ads" title="Growth and paid promotion" lead="Ads are one tool in a bigger kit. We grow three different things, and each one needs a different mix.">
         <div className="pl-grid3">
           <div className="pl-card"><span className="pl-tag">Talent</span><b>More fans to each page</b><p>Promo pages and paid shoutouts, creator collabs, cross-promotion between our own talent, community promotion on platforms like Reddit, and brand deals and partnerships, which Kayleigh already runs.</p></div>
-          <div className="pl-card"><span className="pl-tag">LUXE</span><b>More creators to us</b><p>The recruiting site and ads, creator referrals, partnerships with people creators already trust, and a LUXE presence that makes us the agency they want to sign with.</p></div>
+          <div className="pl-card"><span className="pl-tag">Luxe</span><b>More creators to us</b><p>The recruiting site and ads, creator referrals, partnerships with people creators already trust, and a Luxe presence that makes us the agency they want to sign with.</p></div>
           <div className="pl-card"><span className="pl-tag">iCheck</span><b>More users and placements</b><p>More of our talent placed on iCheck, promotion through their audiences, and paid campaigns where the platforms allow them.</p></div>
         </div>
         <h3>From the basics to creative campaigns</h3>
@@ -214,14 +214,14 @@ export default function PlanContent() {
         </div>
         <p>I keep a working playbook of growth ideas across all four levels. I&rsquo;ll bring forward the ones that fit each talent and each goal as proposals, and the approved ones go into the dashboard as tasks. Approved strategies are kept in the dashboard&rsquo;s Playbooks section, grouped by type. Ideas that aren&rsquo;t approved stay with me until they are.</p>
         <div className="pl-card pl-accent"><b>Budgets: nothing is spent without approval.</b><p>For each of the three, I&rsquo;ll propose a small test budget and the number it should move. We run it, report the results on the Friday scoreboard, and scale only what works.</p></div>
-        <div className="pl-decision"><p className="pl-flag-t"><span aria-hidden>🔷</span>Decision for leadership: a test budget for each</p><p>How much we test with each month for talent, LUXE and iCheck, and whether iCheck promotion comes from the marketing budget or iCheck&rsquo;s own.</p></div>
+        <div className="pl-decision"><p className="pl-flag-t"><span aria-hidden>🔷</span>Decision for leadership: a test budget for each</p><p>How much we test with each month for talent, Luxe and iCheck, and whether iCheck promotion comes from the marketing budget or iCheck&rsquo;s own.</p></div>
       </Sec>
 
       <Sec id="flags" n="08" kicker="Needs leadership's attention" title="Flags for leadership" lead="The first three matter most.">
         <div className="pl-flags">
-          <Flag t="1 · Operational security">As Alex&rsquo;s team starts running accounts, logins have to stay out of group chats and stay with LUXE when people leave. We need a LUXE-owned password manager, company emails and phone numbers for the accounts we run, the access register, same-day offboarding, and no passwords in Discord or texts. If some of this exists already, I just need to know what&rsquo;s in place.</Flag>
+          <Flag t="1 · Operational security">As Alex&rsquo;s team starts running accounts, logins have to stay out of group chats and stay with Luxe when people leave. We need a Luxe-owned password manager, company emails and phone numbers for the accounts we run, the access register, same-day offboarding, and no passwords in Discord or texts. If some of this exists already, I just need to know what&rsquo;s in place.</Flag>
           <Flag t="2 · Posting on every platform is the next level">Today we advise on talent&rsquo;s Instagram, TikTok and X but don&rsquo;t post on them; Alex&rsquo;s team posts only on platforms like Reddit, Snapchat and Tryst. The agencies we compete with post everywhere. We start with the current setup and grow operations until we can post on Instagram, TikTok and X for Top talent.</Flag>
-          <Flag t="3 · Who owns the accounts we create">If a talent leaves, does LUXE keep the accounts we built and ran, or do they go with her? We also need written permission from each talent before we post on her behalf. This may belong in the talent contract.</Flag>
+          <Flag t="3 · Who owns the accounts we create">If a talent leaves, does Luxe keep the accounts we built and ran, or do they go with her? We also need written permission from each talent before we post on her behalf. This may belong in the talent contract.</Flag>
           <Flag t="4 · Tracking links and attribution">I recommend tracking links on every account Alex runs, but not asking talent to change their main link right now. Some of our impact will show up as growth rather than attributed revenue. Talent have already asked whether this work is being done for them, so visible results matter.</Flag>
           <Flag t="5 · Alex's capacity">At roughly half his time, there&rsquo;s a limit to how many Top talent Alex can post for. I&rsquo;ll propose a cap after the first two weeks.</Flag>
           <Flag t="6 · Putting more talent on iCheck">Placing more of our talent on iCheck gives them exposure and brings more users to iCheck. If we aren&rsquo;t doing it for every suitable talent, we should be.</Flag>
@@ -241,9 +241,9 @@ export default function PlanContent() {
             ['Who sits at each service level', 'Decides who gets Alex’s operations work'],
             ['Confirm Alex’s 50/50 split with iCheck and his “funnels and tech” scope', 'Sets how much operations work we can take on'],
             ['What the promo group does and how it fits', 'Keeps two teams from promoting the same talent'],
-            ['A test budget for talent, LUXE and iCheck', 'Nothing is spent until it’s approved'],
+            ['A test budget for talent, Luxe and iCheck', 'Nothing is spent until it’s approved'],
             ['Password manager, company emails and numbers', 'Needed before Alex runs accounts at scale'],
-            ['Account ownership and talent permission to post', 'Protects LUXE if a talent leaves'],
+            ['Account ownership and talent permission to post', 'Protects Luxe if a talent leaves'],
             ['Tracking links on accounts we run only, or wider', 'Decides what we can attribute'],
             ['The metrics list Charity mentioned', 'Folded into the Friday scoreboard'],
           ].map(([a, b]) => <div key={a} className="pl-tr"><span>{a}</span><span>{b}</span></div>)}
@@ -255,7 +255,7 @@ export default function PlanContent() {
         <SignOff />
       </section>
 
-      <footer className="pl-foot">Prepared by Danny, Interim CMO · LUXE Marketing · Confidential</footer>
+      <footer className="pl-foot">Prepared by Danny, Interim CMO · Luxe Marketing · Confidential</footer>
     </main>
   )
 }

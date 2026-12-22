@@ -57,7 +57,7 @@ export default function TeamContent() {
       </nav>
 
       <header className="pl-hero">
-        <p className="pl-eyebrow">LUXE Marketing · Team game plan</p>
+        <p className="pl-eyebrow">Luxe Marketing · Team game plan</p>
         <h1>How we work <em>now</em></h1>
         <p className="pl-lead">Everything from the kickoff, in one place. Study it, send your check-in at the bottom, and we’ll meet briefly to hear what’s working and what isn’t. <b>The call is being rescheduled</b>; Danny will share the new time.</p>
         <div className="pl-hero-cta"><a className="pl-btn" href="#plan">Start reading</a><a className="pl-btn ghost" href="#dashboard">Watch the walkthrough</a></div>
@@ -68,7 +68,7 @@ export default function TeamContent() {
         </div>
       </header>
 
-      <Sec id="plan" n="01" kicker="The game plan" title="Why we’re changing" lead="LUXE has the people to run a real marketing department. What we’ve been missing is one shared system, so good work is easy to see, easy to follow through on, and easy to measure.">
+      <Sec id="plan" n="01" kicker="The game plan" title="Why we’re changing" lead="Luxe has the people to run a real marketing department. What we’ve been missing is one shared system, so good work is easy to see, easy to follow through on, and easy to measure.">
         <div className="pl-grid2">
           {[
             ['The first days set the tone.', 'Reaching out quickly and showing progress from day one tells talent we’re already working on their growth, so they feel supported from the start.'],
@@ -111,7 +111,7 @@ export default function TeamContent() {
           <div className="pl-card"><b>Content handoff</b><p>Kayleigh gets content from the talent and logs it; Alex posts from what’s marked Ready. Requests run through the dashboard, not group chats.</p></div>
           <div className="pl-card"><b>Keeping talent</b><p>Talent messages get answered the same business day. A talent who goes quiet, misses two check-ins or raises a complaint is marked At risk, and Danny contacts them within one business day.</p></div>
           <div className="pl-card"><b>Escalation</b><p>No action after two check-ins comes to Danny. Still stuck after he’s spoken with them, it goes to Charity.</p></div>
-          <div className="pl-card"><b>Working with Sales</b><p>We bring more fans to each talent’s page and keep talent with LUXE; Sales turns those fans into revenue. Positioning changes go to Sales, and warning signs travel both ways.</p></div>
+          <div className="pl-card"><b>Working with Sales</b><p>We bring more fans to each talent’s page and keep talent with Luxe; Sales turns those fans into revenue. Positioning changes go to Sales, and warning signs travel both ways.</p></div>
         </div>
         <div className="pl-card pl-accent pl-gap"><b>One version of the truth</b><p>The game plan, the dashboard and its guides, and any meeting notes, scripts or slides always match. When something changes in one of them, it’s updated in all of them the same day. If you change something, or spot something that’s out of date, tell Danny.</p></div>
       </Sec>
@@ -234,7 +234,7 @@ export default function TeamContent() {
         <p>Alex sets this up with Danny once a test is approved.</p>
         <ol className="pl-steps">
           {[
-            ['A LUXE-owned Business Portfolio', 'Created in Meta Business for LUXE, not on anyone’s personal account. Danny and Alex are admins, with two-factor sign-in on for both.'],
+            ['A Luxe-owned Business Portfolio', 'Created in Meta Business for Luxe, not on anyone’s personal account. Danny and Alex are admins, with two-factor sign-in on for both.'],
             ['The ad account', 'Created inside the portfolio. Leadership adds the payment method directly in Meta: card details never go through chat or the dashboard.'],
             ['A spending limit', 'Set the account spending limit to the approved budget, so it can’t spend a dollar more.'],
             ['The Instagram account, connected', 'Only with the talent’s written OK on file. She approves the request in her own Instagram app. We never ask for her password.'],
@@ -278,7 +278,7 @@ export default function TeamContent() {
         <CheckIn />
       </section>
 
-      <footer className="pl-foot">LUXE Marketing · Team game plan · Questions anytime: ask Danny.</footer>
+      <footer className="pl-foot">Luxe Marketing · Team game plan · Questions anytime: ask Danny.</footer>
     </main>
   )
 }
