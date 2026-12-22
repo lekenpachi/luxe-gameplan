@@ -183,7 +183,7 @@ export default function TeamContent() {
         <p className="pl-mut pl-small">Screenshots use sample talent. Your invite comes from Danny: sign in with the email it went to. For security, the dashboard signs you out after 4 hours without activity, and this page asks for the passcode again after 6 hours. Not sure where something goes? Ask Danny before logging it somewhere else.</p>
       </Sec>
 
-      <Sec id="measure" n="06" kicker="Results, not activity" title="How we measure it" lead="Leadership sees five numbers every Friday, plus growth against starting numbers for every talent we work with.">
+      <Sec id="measure" n="06" kicker="Results, not activity" title="How we measure it" lead="Leadership sees five numbers every Monday, plus growth against starting numbers for every talent we work with.">
         <div className="pl-kpis">
           {[['Talent with a current plan', 'Updated in the last 14 days'], ['Hours to first contact', 'Signing to first message'], ['Talent lost', 'This week, with the reason'], ['New attributed subs', 'Through our tracking links'], ['Attributed revenue', 'Confirmed with Sales']].map(([a, b]) => <div key={a}><b>{a}</b><span>{b}</span></div>)}
         </div>
@@ -199,7 +199,7 @@ export default function TeamContent() {
         <div className="pl-grid3">
           <div className="pl-card"><b>Grow her Instagram, never her paid page</b><p>Ads send people to an Instagram profile. In Meta’s terms that’s a Traffic campaign with the Instagram profile as the destination, optimized for profile visits. The profile does the rest. Sending ads to a secondary account rather than her main one is highly recommended, so a flag from the ads can’t touch her main audience. Leadership decides.</p></div>
           <div className="pl-card"><b>Test many, keep the winners</b><p>Launch 6 to 10 short videos at once within one capped budget. After about 3 days, cut the weakest and keep the winners. Nobody puts real money behind an ad until it has proven itself.</p></div>
-          <div className="pl-card"><b>Measure everything</b><p>The account the ads send people to gets its own tracking link, with our ad spend entered as its promo cost, so cost per subscriber is calculated for us. Starting numbers go in before launch, and results go on Friday’s scoreboard.</p></div>
+          <div className="pl-card"><b>Measure everything</b><p>The account the ads send people to gets its own tracking link, with our ad spend entered as its promo cost, so cost per subscriber is calculated for us. Starting numbers go in before launch, and results go on Monday’s scoreboard.</p></div>
         </div>
 
         <Flag t="Why our ads never point at OnlyFans">Meta’s ad rules ban adult content in ads, including nudity, near-nudity, sexually suggestive poses and revealing clothing. OnlyFans’ own Terms of Service also tell creators not to promote their account using Google Ads “or any similar advertising platform.” An ad that points at a talent’s OnlyFans puts our ad account and her OnlyFans account at risk, so every ad stays clean and sends people to Instagram.</Flag>
@@ -262,7 +262,7 @@ export default function TeamContent() {
         <div className="pl-grid3">
           <div className="pl-card"><span className="pl-tag">Before · Kayleigh</span><p>Record her starting numbers: followers, average likes and comments, profile visits if shown, posts per week. Leadership adds her subscriber count. Check her bio and links are clean, since a Beacons link just cost James his Instagram. Make sure she knows when the ads start.</p></div>
           <div className="pl-card"><span className="pl-tag">Daily · Alex</span><p>Every morning, check Ads Manager and Account Quality. Put spend, profile visits, new followers and tracking-link subscribers in the Numbers line of your daily report.</p></div>
-          <div className="pl-card"><span className="pl-tag">Friday · Danny</span><p>The scoreboard: spend, profile visits, new followers, subscribers and cost per subscriber, and the change in her followers and subscribers against her starting numbers.</p></div>
+          <div className="pl-card"><span className="pl-tag">Monday · Danny</span><p>The scoreboard: spend, profile visits, new followers, subscribers and cost per subscriber, and the change in her followers and subscribers against her starting numbers.</p></div>
         </div>
 
         <Flag t="Stop rules">Pause everything and tell Danny the same day if an ad is rejected or the account gets a warning, if her Instagram gets any warning or restriction, or if spend reaches the cap. Never resubmit a rejected ad, or open a new ad account to get around a restriction, without Danny. New ad accounts are watched closely, and repeated rejections can get the whole account restricted.</Flag>

@@ -27,7 +27,7 @@ const FLOW_SHOTS: [string, string, string][] = [
 ]
 
 const SHOTS: [string, string, string][] = [
-  ['overview', 'Overview', 'The Friday numbers, what’s overdue or blocked, talent at risk and today’s reports, at a glance.'],
+  ['overview', 'Overview', 'The Monday numbers, what’s overdue or blocked, talent at risk and today’s reports, at a glance.'],
   ['talent', 'Talent', 'Service level, stage, last contact and next check-in for every talent. Overdue check-ins turn red.'],
   ['record', 'Talent records', 'Starting numbers, latest numbers and notes to Sales live on each talent.'],
   ['onboarding', 'Onboarding', 'Every signing against the 24-hour and 72-hour checkpoints.'],
@@ -106,7 +106,7 @@ export default function PlanContent() {
           <div className="pl-tr pl-th"><span>When</span><span>What leadership gets from me</span></div>
           {[
             ['Every weekday', 'I review every report and send a short update by 6 PM PT: what moved, what’s blocked, what needs a decision.'],
-            ['Every Friday', 'The scoreboard: five numbers, growth against starting numbers, what changed, and next week’s priorities.'],
+            ['Every Monday', 'The scoreboard: five numbers, growth against starting numbers, what changed, and next week’s priorities.'],
             ['Every week', 'A check-in with each arm to review their work and fix what isn’t working.'],
             ['Every new plan', 'A review of each talent plan before it goes out, within one business day.'],
             ['Every 30 days', 'A review of each talent against their starting numbers, with a service-level recommendation.'],
@@ -144,15 +144,15 @@ export default function PlanContent() {
         <div className="pl-grid2">
           <div className="pl-card"><b>Prioritize, then close the loop</b><p>Each plan leads with the few changes that matter most. At every check-in we log what was adopted, how consistently they&rsquo;re posting, and what moved.</p></div>
           <div className="pl-card"><b>Content handoff</b><p>Kayleigh gets content from talent and logs it; Alex posts from what&rsquo;s marked ready. Requests run through the dashboard, not group chats.</p></div>
-          <div className="pl-card"><b>Working with Sales</b><p>Marketing brings more fans to each talent&rsquo;s page and keeps talent with Luxe; Sales turns those fans into revenue. Positioning changes go to Sales, Sales confirms our numbers every Friday, and warning signs travel both ways.</p></div>
+          <div className="pl-card"><b>Working with Sales</b><p>Marketing brings more fans to each talent&rsquo;s page and keeps talent with Luxe; Sales turns those fans into revenue. Positioning changes go to Sales, Sales confirms our numbers every Monday, and warning signs travel both ways.</p></div>
           <div className="pl-card"><b>Keeping talent</b><p>Talent messages are answered the same business day. A talent who goes quiet, misses two check-ins or raises a complaint is marked At risk, and I contact them within one business day.</p></div>
           <div className="pl-card"><b>Escalation</b><p>No action after two check-ins comes to me. Still stuck after I&rsquo;ve spoken with them, it goes to Charity.</p></div>
-          <div className="pl-card"><b>Daily rhythm</b><p>Everyone files a five-line report by 5 PM PT. I review them, send leadership a short update, and send a scoreboard every Friday.</p></div>
+          <div className="pl-card"><b>Daily rhythm</b><p>Everyone files a five-line report by 5 PM PT. I review them, send leadership a short update, and send a scoreboard every Monday.</p></div>
         </div>
         <div className="pl-card pl-accent" style={{ marginTop: 14 }}><b>One version of the truth</b><p>This game plan, the team&rsquo;s game plan, the dashboard and its guides, and any meeting notes, scripts or slides always match. When something changes in one of them, whether leadership or the team makes the change, it&rsquo;s updated in all of them the same day.</p></div>
       </Sec>
 
-      <Sec id="measure" n="04" kicker="Results, not activity" title="How we measure it" lead="Leadership sees five numbers every Friday, plus growth against starting numbers for the talent we work with, so work a tracking link can’t capture still counts. Behind them, each arm tracks its own in the dashboard.">
+      <Sec id="measure" n="04" kicker="Results, not activity" title="How we measure it" lead="Leadership sees five numbers every Monday, plus growth against starting numbers for the talent we work with, so work a tracking link can’t capture still counts. Behind them, each arm tracks its own in the dashboard.">
         <div className="pl-kpis">
           {[['Talent with a current plan', 'Updated in the last 14 days'], ['Hours to first contact', 'Signing to first message'], ['Talent lost', 'This week, with the reason'], ['New attributed subs', 'Through our tracking links'], ['Attributed revenue', 'Confirmed with Sales']].map(([a, b]) => <div key={a}><b>{a}</b><span>{b}</span></div>)}
         </div>
@@ -188,11 +188,11 @@ export default function PlanContent() {
 
       <Sec id="launch" n="06" kicker="No long roadmap" title="Launch sequence" lead="Once we have the green light, we work through these steps in order, and each one sets up the next.">
         <ol className="pl-launch">
-          {['Leadership confirms the active talent list.', 'Every talent goes into the dashboard, with a service level once approved.', 'The team gets the walkthrough video and the written guides.', 'Kayleigh updates every talent: last check-in, content sheet, niche, starting numbers, next check-in.', 'The onboarding questionnaire and steps are finalized and tied to the dashboard.', 'Alex sets up approved new accounts, with a tracking link on each.', 'A record of every account we run, kept in Alex’s current setup for now, with a stronger system as we grow.', 'Daily reports start; the first Friday scoreboard follows that week.', 'The recruiting site and ad mockups come to you for review.'].map((s) => <li key={s}>{s}</li>)}
+          {['Leadership confirms the active talent list.', 'Every talent goes into the dashboard, with a service level once approved.', 'The team gets the walkthrough video and the written guides.', 'Kayleigh updates every talent: last check-in, content sheet, niche, starting numbers, next check-in.', 'The onboarding questionnaire and steps are finalized and tied to the dashboard.', 'Alex sets up approved new accounts, with a tracking link on each.', 'A record of every account we run, kept in Alex’s current setup for now, with a stronger system as we grow.', 'Daily reports start; the first Monday scoreboard follows.', 'The recruiting site and ad mockups come to you for review.'].map((s) => <li key={s}>{s}</li>)}
         </ol>
         <h3>What success looks like after 30 days</h3>
         <ul className="pl-checks">
-          {['Every talent in the dashboard with a service level and a written plan.', 'Every new signing contacted within 24 hours, with a plan within 72.', 'Starting numbers recorded and at least one check-in logged for every talent.', 'The first Priority and Top talent live on new platforms, with tracking links.', 'A daily report from everyone, every weekday, and four Friday scoreboards.', 'A plan for secure account access as we grow, if approved.'].map((s) => <li key={s}>{s}</li>)}
+          {['Every talent in the dashboard with a service level and a written plan.', 'Every new signing contacted within 24 hours, with a plan within 72.', 'Starting numbers recorded and at least one check-in logged for every talent.', 'The first Priority and Top talent live on new platforms, with tracking links.', 'A daily report from everyone, every weekday, and four Monday scoreboards.', 'A plan for secure account access as we grow, if approved.'].map((s) => <li key={s}>{s}</li>)}
         </ul>
         <h3>Inbound recruiting</h3>
         <p>We haven&rsquo;t put enough into bringing talent to us. I&rsquo;ll build a talent-facing site with an application form that lands directly in the dashboard&rsquo;s Recruiting page, plus ads that send creators to it once we&rsquo;ve confirmed which platforms allow them. Mockups follow for your review.</p>
@@ -213,7 +213,7 @@ export default function PlanContent() {
           <div className="pl-card"><b>Creative campaigns</b><p>Bigger ideas built around a talent or a moment, for when the basics are in place.</p></div>
         </div>
         <p>I keep a working playbook of growth ideas across all four levels. I&rsquo;ll bring forward the ones that fit each talent and each goal as proposals, and the approved ones go into the dashboard as tasks. Approved strategies are kept in the dashboard&rsquo;s Playbooks section, grouped by type. Ideas that aren&rsquo;t approved stay with me until they are.</p>
-        <div className="pl-card pl-accent"><b>Budgets: nothing is spent without approval.</b><p>For each of the three, I&rsquo;ll propose a small test budget and the number it should move. We run it, report the results on the Friday scoreboard, and scale only what works.</p></div>
+        <div className="pl-card pl-accent"><b>Budgets: nothing is spent without approval.</b><p>For each of the three, I&rsquo;ll propose a small test budget and the number it should move. We run it, report the results on the Monday scoreboard, and scale only what works.</p></div>
         <div className="pl-decision"><p className="pl-flag-t"><span aria-hidden>🔷</span>Decision for leadership: a test budget for each</p><p>How much we test with each month for talent, Luxe and iCheck, and whether iCheck promotion comes from the marketing budget or iCheck&rsquo;s own.</p></div>
       </Sec>
 
@@ -245,7 +245,7 @@ export default function PlanContent() {
             ['Password manager, company emails and numbers', 'Needed before Alex runs accounts at scale'],
             ['Account ownership and talent permission to post', 'Protects Luxe if a talent leaves'],
             ['Tracking links on accounts we run only, or wider', 'Decides what we can attribute'],
-            ['The metrics list Charity mentioned', 'Folded into the Friday scoreboard'],
+            ['The metrics list Charity mentioned', 'Folded into the Monday scoreboard'],
           ].map(([a, b]) => <div key={a} className="pl-tr"><span>{a}</span><span>{b}</span></div>)}
         </div>
       </Sec>
