@@ -154,7 +154,7 @@ export default function PlanContent() {
 
       <Sec id="measure" n="04" kicker="Results, not activity" title="How we measure it" lead="Leadership sees five numbers every Monday, plus growth against starting numbers for the talent we work with, so work a tracking link can’t capture still counts. Behind them, each arm tracks its own in the dashboard.">
         <div className="pl-kpis">
-          {[['Talent with a current plan', 'Updated in the last 14 days'], ['Hours to first contact', 'Signing to first message'], ['Talent lost', 'This week, with the reason'], ['New attributed subs', 'Through our tracking links'], ['Attributed revenue', 'Confirmed with Sales']].map(([a, b]) => <div key={a}><b>{a}</b><span>{b}</span></div>)}
+          {[['Talent with a current plan', 'Updated in the last 14 days'], ['Hours to first contact', 'Signing to first message'], ['Talent lost', 'This week, with the reason'], ['Total subs', 'Logged every Monday, with subs on our links'], ['Attributed revenue', 'Not tracked yet']].map(([a, b]) => <div key={a}><b>{a}</b><span>{b}</span></div>)}
         </div>
         <div className="pl-table">
           <div className="pl-tr pl-th"><span>Arm</span><span>What it tracks</span></div>
@@ -162,7 +162,7 @@ export default function PlanContent() {
           <div className="pl-tr"><span>Social media consultant</span><span>Roster with a current plan; check-ins on time; recommendations adopted; 30-day growth against starting numbers; reply time; brand deals pitched and closed</span></div>
           <div className="pl-tr"><span>Operations</span><span>Accounts set up; posts per week; traffic and subscribers through tracking links; stream hours against plan; iCheck placements; account health</span></div>
         </div>
-        <Flag t="Work that can't carry a tracking link">Most of Kayleigh&rsquo;s work happens on accounts where we won&rsquo;t ask talent to change their main link, so it can&rsquo;t carry a tracking link. That doesn&rsquo;t mean it isn&rsquo;t bringing in subscribers. We measure it with before-and-after snapshots: starting numbers at onboarding, compared at every check-in and at 30 days.</Flag>
+        <Flag t="Work that can't carry a tracking link">Much of Kayleigh&rsquo;s work happens on accounts talent run themselves. Top talent put their own tracked link where the platform allows it, like their Twitter bio, but most of that work can&rsquo;t carry a tracking link. That doesn&rsquo;t mean it isn&rsquo;t bringing in subscribers. We measure it with before-and-after snapshots: starting numbers at onboarding, compared at every check-in and at 30 days.</Flag>
       </Sec>
 
       <Sec id="demo" n="05" kicker="Where the department runs" title="The dashboard" lead="One place for every talent, task, approval and report. Here's a quick tour.">
@@ -222,7 +222,7 @@ export default function PlanContent() {
           <Flag t="1 · Operational security">Alex&rsquo;s current setup works for now, and we build on top of it. As we scale, logins should stay with Luxe when people leave, so in time we&rsquo;ll want a Luxe-owned password manager, company emails and phone numbers for the accounts we run, a record of who can get into what, same-day offboarding, and passwords out of Discord and texts. If some of this exists already, I just need to know what&rsquo;s in place.</Flag>
           <Flag t="2 · Posting on every platform is the next level">Today we advise on talent&rsquo;s Instagram, TikTok and X but don&rsquo;t post on them; Alex&rsquo;s team posts only on platforms like Reddit, Snapchat and Tryst. The agencies we compete with post everywhere. We start with the current setup and grow operations until we can post on Instagram, TikTok and X for Top talent.</Flag>
           <Flag t="3 · Who owns the accounts we create">If a talent leaves, does Luxe keep the accounts we built and ran, or do they go with her? We also need written permission from each talent before we post on her behalf. This may belong in the talent contract.</Flag>
-          <Flag t="4 · Tracking links and attribution">I recommend tracking links on every new account Alex sets up, leaving the accounts he already runs as they are, and not asking talent to change their main link right now. Some of our impact will show up as growth rather than attributed revenue. Talent have already asked whether this work is being done for them, so visible results matter.</Flag>
+          <Flag t="4 · Tracking links and attribution">I recommend tracking links on every new account Alex sets up, leaving the accounts he already runs as they are, and not asking talent to change their main link right now. Some of our impact will show up as growth rather than attributed revenue. Talent have already asked whether this work is being done for them, so visible results matter. Update (Dec 21): leadership approved the X launch, so Top talent now put their own tracked link in their Twitter bio and a pinned post, with Kayleigh&rsquo;s guidance.</Flag>
           <Flag t="5 · Alex's capacity">At roughly half his time, there&rsquo;s a limit to how many Top talent Alex can post for. I&rsquo;ll propose a cap after the first two weeks.</Flag>
           <Flag t="6 · Putting more talent on iCheck">Placing more of our talent on iCheck gives them exposure and brings more users to iCheck. If we aren&rsquo;t doing it for every suitable talent, we should be.</Flag>
           <Flag t="7 · Ad platform rules for recruiting">Ad platforms are strict about anything tied to adult content. I&rsquo;ll confirm which allow agency recruiting ads before we design any.</Flag>
@@ -244,7 +244,7 @@ export default function PlanContent() {
             ['A test budget for talent, Luxe and iCheck', 'Nothing is spent until it’s approved'],
             ['Password manager, company emails and numbers', 'Needed before Alex runs accounts at scale'],
             ['Account ownership and talent permission to post', 'Protects Luxe if a talent leaves'],
-            ['Tracking links on accounts we run only, or wider', 'Decides what we can attribute'],
+            ['Tracking links beyond Top talent’s own Twitter, Reddit and Bluesky', 'Decides what else we can attribute'],
             ['The metrics list Charity mentioned', 'Folded into the Monday scoreboard'],
           ].map(([a, b]) => <div key={a} className="pl-tr"><span>{a}</span><span>{b}</span></div>)}
         </div>

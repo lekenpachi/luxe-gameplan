@@ -146,7 +146,7 @@ export default function TeamContent() {
             <List items={[
               'Setting up accounts on new platforms for Priority and Top talent.',
               'Posting for Top talent, from content marked Ready.',
-              'A tracking link on every new account we set up.',
+              'A tracking link on every new account we set up, and in each Top talent’s own Twitter bio and pinned post.',
               'Stream schedules and iCheck placements.',
               'A weekly health check on every account, with bans, locks or flags reported the same day.',
             ]} />
@@ -185,9 +185,9 @@ export default function TeamContent() {
 
       <Sec id="measure" n="06" kicker="Results, not activity" title="How we measure it" lead="Leadership sees five numbers every Monday, plus growth against starting numbers for every talent we work with.">
         <div className="pl-kpis">
-          {[['Talent with a current plan', 'Updated in the last 14 days'], ['Hours to first contact', 'Signing to first message'], ['Talent lost', 'This week, with the reason'], ['New attributed subs', 'Through our tracking links'], ['Attributed revenue', 'Confirmed with Sales']].map(([a, b]) => <div key={a}><b>{a}</b><span>{b}</span></div>)}
+          {[['Talent with a current plan', 'Updated in the last 14 days'], ['Hours to first contact', 'Signing to first message'], ['Talent lost', 'This week, with the reason'], ['Total subs', 'Logged every Monday, with subs on our links'], ['Attributed revenue', 'Not tracked yet']].map(([a, b]) => <div key={a}><b>{a}</b><span>{b}</span></div>)}
         </div>
-        <div className="pl-card pl-gap"><b>Why starting numbers matter</b><p>Most of Kayleigh’s work happens on accounts where we won’t ask talent to change their main link, so it can’t carry a tracking link. That doesn’t mean it isn’t working. We measure it with before-and-after: starting numbers at onboarding, compared at every check-in and at 30 days. The starting number is the “before” in every result we report.</p></div>
+        <div className="pl-card pl-gap"><b>Why starting numbers matter</b><p>Much of Kayleigh’s work happens on accounts talent run themselves. Top talent put their own tracked link where the platform allows it, like their Twitter bio, but most of that work can’t carry a tracking link. That doesn’t mean it isn’t working. We measure it with before-and-after: starting numbers at onboarding, compared at every check-in and at 30 days. The starting number is the “before” in every result we report.</p></div>
       </Sec>
 
       <Sec id="meta" n="07" kicker="Paid promotion" title="Meta ads: how we run them" lead={META_LOCKED ? 'Chase wants Meta ads running. The plan is being finalized with leadership, and this section unlocks as soon as it’s approved.' : 'Chase wants Meta ads running, and this is how we run every Meta campaign. The details of each test, like the talent, budget and timeline, live in the dashboard under Playbooks once leadership approves it.'}>
