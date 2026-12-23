@@ -129,12 +129,13 @@ export default function TeamContent() {
               'Starting numbers recorded before any changes.',
               'Check-ins logged with what changed and the next date.',
               'Content requests from talent, and the handoff to Alex.',
+              'Tracking links on accounts talent run: guiding Top talent to put theirs in their own Twitter bio and pinned post.',
               'Brand partnership research and pitches. Leadership reviews pitches before they’re sent.',
             ]} />
             <h4>Your dashboard pages</h4>
             <p>Talent, Content, Brand deals, Tasks and Daily reports.</p>
             <h4>Your guides in the dashboard</h4>
-            <p>1 Dashboard quickstart · 3 Cleanup, starting numbers and check-ins · 6 Content handoff · 7 Daily report · 9 How a task moves · 10 Tips and quirks</p>
+            <p>1 Dashboard quickstart · 3 Cleanup, starting numbers and check-ins · 5 Tracking links · 6 Content handoff · 7 Daily report · 9 How a task moves · 10 Tips and quirks</p>
             <h4>How your work is measured</h4>
             <p>Talent with a current plan, check-ins on time, recommendations adopted, 30-day growth against starting numbers, reply time, and brand deals pitched and closed.</p>
           </div>
@@ -146,7 +147,7 @@ export default function TeamContent() {
             <List items={[
               'Setting up accounts on new platforms for Priority and Top talent.',
               'Posting for Top talent, from content marked Ready.',
-              'A tracking link on every new account we set up, and in each Top talent’s own Twitter bio and pinned post.',
+              'Tracking links on the accounts we run, starting with every new one we set up.',
               'Stream schedules and iCheck placements.',
               'A weekly health check on every account, with bans, locks or flags reported the same day.',
             ]} />
